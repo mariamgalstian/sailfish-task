@@ -1,0 +1,921 @@
+[
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "a1f8a7fe-c49d-4008-a319-96fdf404ea04",
+    "start_timestamp": 1740748518952,
+    "end_timestamp": 1740748551952,
+    "session_ids": ["e85dfbda-f388-40cd-b444-315bbda398d7"],
+    "note": "Went to insights, charts, dashboards, triggered exception #4 (1 time)",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "14eba2aa-b5cf-4198-a0f6-232ebab2dc4f",
+        "start_timestamp": 1740749346654,
+        "end_timestamp": 1740749367654,
+        "session_ids": ["f4d8065d-fe2f-40ad-991d-64dc668282ac"],
+        "note": "Went to insights, dashboards, triggered exception #4 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "2f6d2e20-7c56-4ce9-98c1-5ece87330ef2",
+        "start_timestamp": 1741612900560,
+        "end_timestamp": 1741612917560,
+        "session_ids": ["76c21ef3-2eff-4cf8-a9a1-ff718b0ee90e"],
+        "note": "Went to insights, charts, dashboards, triggered exception #4 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "214e0321-9f14-4818-b7f0-975a30a8b7dd",
+        "start_timestamp": 1741199665426,
+        "end_timestamp": 1741199728426,
+        "session_ids": ["20d68dcf-0646-48eb-9262-9e834104c08e"],
+        "note": "Went to issues, 596, modify snooze, created some date with clock, then triggered exception #4 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "03a15231-3e73-487d-a9ec-6a25ec77dac1",
+        "start_timestamp": 1743081328325,
+        "end_timestamp": 1743081385325,
+        "session_ids": ["3e74731c-a7ea-41ab-855b-31ed373cde2d"],
+        "note": "Went to issues, 624, modify snooze, created some date with clock, then triggered exception #4 (2 times)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "0ad39dc1-c676-43a4-b619-b0e8fe23c775",
+        "start_timestamp": 1741331834177,
+        "end_timestamp": 1741331888177,
+        "session_ids": ["9af54c0d-2071-4434-9ec2-4c4d40044221"],
+        "note": "triggered exception 4 from Feature Request page after submitting a new feature request.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "4bef14b9-ac98-4ea1-b869-4bd615f9fad8",
+        "start_timestamp": 1741331672939,
+        "end_timestamp": 1741331708939,
+        "session_ids": ["65308320-bfe4-4af9-a032-ef06e6206245"],
+        "note": "triggered exception 4 from Feature Request page after submitting a new feature request.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "3281065d-6219-40a5-addb-7912ee83ff02",
+    "start_timestamp": 1740749755715,
+    "end_timestamp": 1740749805715,
+    "session_ids": ["4c21290f-4f1b-4d44-9215-24dbd8144914"],
+    "note": "Went to settings, recording, general, typed something, discarded, then triggered exception #1 (2 times)",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "46ed4b86-768f-477b-9851-db9f8cea933f",
+        "start_timestamp": 1741621196153,
+        "end_timestamp": 1741621246153,
+        "session_ids": ["dd2e4718-4759-4e96-90e6-c4fbc6a1bba5"],
+        "note": "Went to insights, sql, sql-lab, opened test-dash, then triggered exception #1 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "63c3a82e-4bbf-4854-b2d6-280f749a1644",
+        "start_timestamp": 1741200703608,
+        "end_timestamp": 1741200748608,
+        "session_ids": ["ef41ccdc-0856-4b54-b6d5-75ae2bf0aec2"],
+        "note": "Went to feature requests, created a new item with different name, liked it, then triggered exception #1 (2 times)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "8a1ddc95-2ed5-4c5e-81a0-8b6b005f3a95",
+        "start_timestamp": 1743080034001,
+        "end_timestamp": 1743080103001,
+        "session_ids": ["2de57091-aa35-4b9d-ab34-04a59edd3efe"],
+        "note": "Went to settings, general, wrote sth, discarded, went to privacy, clicked multiple times on some checkbox, then triggered exception #1 (2 times)",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "8ba405d6-100b-43c4-a132-492675df5dd4",
+    "start_timestamp": 1741270042879,
+    "end_timestamp": 1741270105879,
+    "session_ids": ["a8736d7c-c7e4-4dc0-816e-442319809c17"],
+    "note": "Save button does not work in the settings, general",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "6392b7a3-44c5-422c-bd10-636b991b8aba",
+        "start_timestamp": 1741270758029,
+        "end_timestamp": 1741270800029,
+        "session_ids": ["8ea6368a-339b-49cf-94a9-f05cde48f510"],
+        "note": "Save button does not work in the settings, general",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "ac61856d-a446-4485-9e1f-e2b4fbba9dce",
+    "start_timestamp": 1741272585434,
+    "end_timestamp": 1741272688434,
+    "session_ids": ["110b7a2e-e1e6-4f4a-9665-b392ffddced3"],
+    "note": "Save button does not work in webhook notification page in settings",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "1cb56504-e493-46cf-8bcd-dc2069d0bad4",
+        "start_timestamp": 1741326287740,
+        "end_timestamp": 1741326349740,
+        "session_ids": ["856ca710-5c4c-42f5-afb2-1e3ab6277627"],
+        "note": "Save button does not work in webhook notification page in settings",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "82487076-7fec-4169-b39f-5c3f7ba69806",
+        "start_timestamp": 1742206516329,
+        "end_timestamp": 1742206556329,
+        "session_ids": ["46132568-4017-41f4-a177-858a3c374665"],
+        "note": "Save button does not work in webhook notification page in settings. This session has different source revision rather than the parent session.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "0ec14a66-9353-47d4-a8da-2bcc099639c9",
+        "start_timestamp": 1744387442130,
+        "end_timestamp": 1744387489130,
+        "session_ids": ["4001bf94-7926-496e-bfe9-8826359751de"],
+        "note": "Save button does not work in webhook notification page in settings. This is the newest session.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "c78de7e7-4927-4afc-9442-99780bd2ece8",
+        "start_timestamp": 1744388320608,
+        "end_timestamp": 1744388527608,
+        "session_ids": ["0fb56405-db68-4a8f-a4a6-6b1ec07f4e3a"],
+        "note": "Save button does not work in webhook notification page in settings. This is the newest session.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "c9f17b34-013d-49e8-8095-f35574d8aa84",
+    "start_timestamp": 1741344037546,
+    "end_timestamp": 1741344095546,
+    "session_ids": ["a271daac-cccb-4952-a411-ebd1dd6aa648"],
+    "note": "Just resolved issue is not instantly visible in the filtered issue list with RESOLVED yes filter option and appears in the list after refreshing the page.",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "ab916e79-29e1-4cc0-bdf6-53d5b3aa4e3f",
+        "start_timestamp": 1741343892154,
+        "end_timestamp": 1741343989154,
+        "session_ids": ["43b6f065-b55a-45b9-ad2b-8e57311499c9"],
+        "note": "Just resolved issue is not instantly visible in the filtered issue list with RESOLVED yes filter option and appears in the list after refreshing the page.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "86b4bc9a-33c9-44a1-8bc8-09dff1d1d3e7",
+        "start_timestamp": 1741344590095,
+        "end_timestamp": 1741344628095,
+        "session_ids": ["01073391-598a-4666-9969-e5c8380a1012"],
+        "note": "Just resolved issue is not instantly visible in the filtered issue list with RESOLVED yes filter option and appears in the list after refreshing the page.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "cd97e2e7-ee7e-4325-8996-2a0595b12837",
+    "start_timestamp": 1742199912348,
+    "end_timestamp": 1742199932348,
+    "session_ids": ["37e70d75-0751-427f-b6a0-e5f26912165f"],
+    "note": "Save Button does not work in the Edit issue page when the description is empty.",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "b8fc3258-3b2c-4f16-b2cb-968a421c5f14",
+        "start_timestamp": 1742200070150,
+        "end_timestamp": 1742200142150,
+        "session_ids": ["15ae0b36-42c2-4150-8aec-9cbe207a316a"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "3872a1eb-b54e-4f47-87af-aa8aa1743c14",
+        "start_timestamp": 1742200125851,
+        "end_timestamp": 1742200172851,
+        "session_ids": ["2a7164c9-bc4c-4f51-b271-bc1eceefd6d7"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "9867e246-a94a-4ac1-8370-da05b3756251",
+        "start_timestamp": 1742200098619,
+        "end_timestamp": 1742200149619,
+        "session_ids": ["e9c443f3-144e-4eec-a8eb-dd2d8e961755"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "9d869f16-aa47-4f8c-b233-83f7dadaf881",
+        "start_timestamp": 1742203315000,
+        "end_timestamp": 1742203356000,
+        "session_ids": ["4ed2731a-a724-4ad1-a1a7-136b24ed14b6"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "e2869b93-ac0b-41ba-90e4-7f796a442615",
+        "start_timestamp": 1744014241469,
+        "end_timestamp": 1744014284469,
+        "session_ids": ["335d332d-3f72-45b2-8a93-3d3fb709b52f"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "5c5e315e-f596-4482-b08c-446039448327",
+        "start_timestamp": 1744014448995,
+        "end_timestamp": 1744014494995,
+        "session_ids": ["c8d95861-9d37-49ac-9706-c45cd7dea07a"],
+        "note": "Save Button does not work in the Edit issue page when the description is empty.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "f70950fe-5ce3-471f-8775-41fe4236564e",
+    "start_timestamp": 1744014066698,
+    "end_timestamp": 1744014107698,
+    "session_ids": ["ca94d700-7bee-4d10-92e0-8a6d03b4a6d6"],
+    "note": "Went to announecements, did mouse movements, then went to dashboard, then triggered exception #2 (1 time)",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "8d72dfbb-0975-447a-b8b8-6d80d77ec720",
+        "start_timestamp": 1744017873862,
+        "end_timestamp": 1744017910862,
+        "session_ids": ["6aecdeb2-5fd1-46b7-b995-dcfaa52b33da"],
+        "note": "Went to announecements, did mouse movements, clicks, then went to dashboard, then triggered exception #2 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "8997b877-3d6c-49e3-bac7-f60b5c49543d",
+        "start_timestamp": 1744018382493,
+        "end_timestamp": 1744018415493,
+        "session_ids": ["ea7e7fdd-f95e-43ba-b7b5-eb4aca5a3383"],
+        "note": "Went to announecements, did mouse movements, then went to dashboard, ..., then triggered exception #2 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "d479de42-92ab-40af-9acc-0221a4ffa668",
+        "start_timestamp": 1744019512946,
+        "end_timestamp": 1744019631946,
+        "session_ids": ["1eecdfd4-e732-4fd1-935e-cf90a5cfc3cd"],
+        "note": "Went to announecements, did mouse movements, clicks, then went to dashboard, then triggered exception #2 (2 times)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "aa07a3b4-99ca-411b-8157-2dc2b5892bb8",
+        "start_timestamp": 1741329485189,
+        "end_timestamp": 1741329511189,
+        "session_ids": ["5be503e6-a1f3-473d-9435-4d3a9b28fabb"],
+        "note": "triggered exception 2 when examining the issue 597 as a user from Sailfish company.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "29fea15e-5ca4-441d-886b-16b55e9ec330",
+        "start_timestamp": 1741327543265,
+        "end_timestamp": 1741327601265,
+        "session_ids": ["b8fc13d8-ccef-4131-a7d4-f5d45189d6fb"],
+        "note": "triggered exception 2 when examining the issue 597 as a user from Sailfish company.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "62cd9dab-d2ef-43fe-a71e-6434b6d01459",
+    "start_timestamp": 1744014037622,
+    "end_timestamp": 1744014064622,
+    "session_ids": ["bf1c1b82-8d74-4e26-8f6c-bd14d95cb3d5"],
+    "note": "Went to triages, did some mouse movements, then triggered exception #0 (1 time)",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "524e87c6-6523-4b30-a9c1-eeddcc90820a",
+        "start_timestamp": 1744017330261,
+        "end_timestamp": 1744017362261,
+        "session_ids": ["1be60dc3-4f71-4489-a13a-6d5db02cfd55"],
+        "note": "... Triages, mouse movements, then triggered exception #0 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "31b59a16-90f9-49d7-887b-d914d31709eb",
+        "start_timestamp": 1744017829443,
+        "end_timestamp": 1744017862443,
+        "session_ids": ["17211259-8a23-457c-9bd6-53ae39e59c44"],
+        "note": "Went to triages, did some mouse movements/clicks, then triggered exception #0 (1 time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "56b2e3fd-222d-4a75-b223-5152dd83a645",
+        "start_timestamp": 1744019670935,
+        "end_timestamp": 1744019727935,
+        "session_ids": ["20250f0e-0310-4acf-afd2-821121b862a7"],
+        "note": "Went to triages, clicked various things, then triggered exception #0 (2 times)",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "8b17819a-6028-46e2-ae03-a28d01d0f050",
+    "start_timestamp": 1744018154231,
+    "end_timestamp": 1744018188231,
+    "session_ids": ["5b77bd91-7862-4868-9670-b178fbdbb9d9"],
+    "note": "Cannot cancel the select box for the `user real name`.",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "103ede8f-153b-4748-bfe8-9ae38ad6eb89",
+        "start_timestamp": 1744018648716,
+        "end_timestamp": 1744018707716,
+        "session_ids": ["d39ade72-0f14-40ff-8903-bef1dc0196ae"],
+        "note": "Cannot cancel the select box for the `user real name`.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "51c7112a-64df-4c53-a038-6c2a188f2c34",
+        "start_timestamp": 1744018709602,
+        "end_timestamp": 1744018817602,
+        "session_ids": ["d33c75b9-ea4c-4ffb-8881-1347adc28851"],
+        "note": "Cannot cancel the select box for the `user real name`.",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "8e58a6d1-3aa6-4e85-896f-0ad246cbe2ab",
+        "start_timestamp": 1744020056262,
+        "end_timestamp": 1744020141262,
+        "session_ids": ["438df622-9bfc-48d6-ae72-6e89aa218fae"],
+        "note": "Cannot cancel the select box for the `user real name`.",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "660db31e-72d7-4fd6-b0b6-2124c65c079d",
+    "start_timestamp": 1744020668963,
+    "end_timestamp": 1744020800963,
+    "session_ids": ["fa47e2b9-2bbf-4592-888b-318099835099"],
+    "note": "Save button does not work in email notification settings",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "56f7381f-a626-440f-aa65-138aea3b7099",
+        "start_timestamp": 1744020685606,
+        "end_timestamp": 1744020811606,
+        "session_ids": ["908eeb8a-3aa3-47b3-87d4-27e0d89de9d5"],
+        "note": "Save button does not work in email notification settings",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "b782cc9c-2b38-4f8a-8e51-6d37295e8025",
+        "start_timestamp": 1744021261435,
+        "end_timestamp": 1744021341435,
+        "session_ids": ["cc5e4ecf-22d4-4801-8d80-b53867e24a7c"],
+        "note": "Save button does not work in email notification settings",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "e7f3fcf5-d4a4-4112-987e-814e6dd13e0a",
+        "start_timestamp": 1744021473707,
+        "end_timestamp": 1744021549707,
+        "session_ids": ["a1573686-ade3-4d7e-86a0-405bb6e09e08"],
+        "note": "Save button does not work in email notification settings",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "d4ec606e-445b-420b-8bdb-292a2f8e08e7",
+    "start_timestamp": 1744028205658,
+    "end_timestamp": 1744028243658,
+    "session_ids": ["66dcb98b-0c2e-474b-9d16-a50a3867b7c7"],
+    "note": "Went to issues, entered one of them, did various things, and then triggered exception #3 (2 times).",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "6f543f2c-ee91-46d6-92c0-61b09dc6ea4b",
+        "start_timestamp": 1744028297247,
+        "end_timestamp": 1744028358247,
+        "session_ids": ["cb9a34b6-ee03-44a1-9979-c2c31a198c5c"],
+        "note": "Went to issues, entered one of them, snoozed, did various things, and then triggered exception #3 (2 times).",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "91ce9a59-0afd-4c18-940f-11efc29d8ba0",
+        "start_timestamp": 1744028475176,
+        "end_timestamp": 1744028526176,
+        "session_ids": ["83399faa-340e-4c29-afa8-76eb5cb6171e"],
+        "note": "Went to issues, entered one of them, did various things, and then triggered exception #3 (1 time).",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "82af80cd-b526-40c2-b63b-9520a9c31bd6",
+        "start_timestamp": 1744028983498,
+        "end_timestamp": 1744029093498,
+        "session_ids": ["77ef81f4-4f9a-4859-86ba-f65f2620cd09"],
+        "note": "Went to issues, entered an issue, and after various things triggered exception #3 (1 time).",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "6c5544b4-3798-4d1c-9d0b-9c731423257d",
+    "start_timestamp": 1744272722660,
+    "end_timestamp": 1744272786660,
+    "session_ids": ["976299bd-8b65-4526-a637-80217b5cc644"],
+    "note": "Save button does not react when creating a new issue from the traiges page, the results are saved though",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "e8f57507-ff1a-43ff-8a25-d20c775a0729",
+        "start_timestamp": 1744273619013,
+        "end_timestamp": 1744273879013,
+        "session_ids": ["5ed279df-9b9d-4057-897e-94ec0c65553d"],
+        "note": "Save button does not react when creating a new issue from the traiges page, the results are saved though",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "62c54e92-e9b6-4b9b-9443-c7af1df1205c",
+        "start_timestamp": 1744275638787,
+        "end_timestamp": 1744275730787,
+        "session_ids": ["eb4007c6-d197-4624-9384-45eee83c587c"],
+        "note": "Save button does not react when creating a new issue from the traiges page, the results are saved though",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "8d4216b0-1428-44f2-84ac-35df449a73c0",
+        "start_timestamp": 1744277395816,
+        "end_timestamp": 1744277465816,
+        "session_ids": ["dd548fee-f4b4-4231-9883-551c88397355"],
+        "note": "Save button does not react when creating a new issue from the traiges page, the results are saved though",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "26f3f3f9-7198-49ed-ba3d-aab254fc0ea1",
+        "start_timestamp": 1744625597394,
+        "end_timestamp": 1744625695394,
+        "session_ids": ["2ff932c8-bedd-4d0c-996f-e3acfc7bcf02"],
+        "note": "Save button does not react when creating a new issue from the traiges page, the results are saved though",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "da551da2-3111-4a99-b4bf-20d376a0a39a",
+    "start_timestamp": 1744272872935,
+    "end_timestamp": 1744272934935,
+    "session_ids": ["c4592fc5-8250-4d93-8da8-472c4c89fcdd"],
+    "note": "Save button reacts, but does not save anything when deleting an item from webhook notification page in settings (done twice)",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "d5758c10-892d-4a1e-9cba-72aac46caed9",
+        "start_timestamp": 1744276379314,
+        "end_timestamp": 1744276433314,
+        "session_ids": ["4740e4be-34d8-4a68-a496-d929cf27bb62"],
+        "note": "Save button reacts, but does not save anything when deleting an item from webhook notification page in settings (done one time)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "dacc8b2a-a8a9-485b-8935-e209b37a1f93",
+        "start_timestamp": 1744276807563,
+        "end_timestamp": 1744276849563,
+        "session_ids": ["713d395d-1b5e-4c41-b59a-74d52711d594"],
+        "note": "Save button reacts, but does not save anything when deleting an item from webhook notification page in settings (done twice)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "f67741b1-eb6d-4dfa-842c-9fb70f729d8d",
+        "start_timestamp": 1744277846348,
+        "end_timestamp": 1744277930348,
+        "session_ids": ["50da2f99-9bcd-42e9-ba06-a755947d95a1"],
+        "note": "Save button reacts, but does not save anything when deleting an item from webhook notification page in settings (done three times)",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "1205a87d-00b4-48ce-8082-a5f8dedf3493",
+        "start_timestamp": 1744624972710,
+        "end_timestamp": 1744625064710,
+        "session_ids": ["9d0af676-bcef-4513-a6a5-c5efd73506e6"],
+        "note": "Save button reacts, but does not save anything when deleting an item from webhook notification page in settings (done three times)",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "f31fc878-5dc8-466c-ba5e-74f3e5a10c5a",
+    "start_timestamp": 1744273337428,
+    "end_timestamp": 1744273399428,
+    "session_ids": ["bfa5bad5-7516-4a9f-bc0b-0c269700cd04"],
+    "note": "Submit button does not react/work when the text is too long (>255) in the feature requests page",
+    "company_id": "2",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "b546b94f-59c5-46d2-8eb8-815b19fae64a",
+        "start_timestamp": 1744276744964,
+        "end_timestamp": 1744276811964,
+        "session_ids": ["1b7e307d-366e-4325-8e2f-0e5748cfd798"],
+        "note": "Submit button does not react/work when the text is too long (>255) in the feature requests page",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "7876790b-9fab-4076-89d7-30cb1ce7bf45",
+        "start_timestamp": 1744277085093,
+        "end_timestamp": 1744277186093,
+        "session_ids": ["3ca811ef-d50e-4ab1-94f2-a055d44b3686"],
+        "note": "Submit button does not react/work when the text is too long (>255) in the feature requests page",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "debb1d3d-b173-45e6-9f23-c91a421397f2",
+        "start_timestamp": 1744277599659,
+        "end_timestamp": 1744277703659,
+        "session_ids": ["6a4fc192-5fef-4f10-8451-31b8ccaa6201"],
+        "note": "Submit button does not react/work when the text is too long (>255) in the feature requests page",
+        "company_id": "2"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "d9ccf0ad-21db-43ef-aa8d-f0537acfd7b9",
+        "start_timestamp": 1744625898253,
+        "end_timestamp": 1744625996253,
+        "session_ids": ["50beaa28-41a5-47e6-ba0a-9acfe1560f8c"],
+        "note": "Submit button does not react/work when the text is too long (>255) in the feature requests page",
+        "company_id": "2"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "0e26fdba-36da-4ab1-b871-87fc1e28464f",
+    "start_timestamp": 1746529094992,
+    "end_timestamp": 1746529221992,
+    "session_ids": ["c618f428-395f-4bb6-bdda-b2772e11e081"],
+    "note": "Typed a message in chat, went to user profile, edited organization name, changed the theme (dark/light) came back and tried to update with an empty name, save did not react.",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "33673f28-e2e6-43e5-98f9-d83640f03add",
+        "start_timestamp": 1746529889143,
+        "end_timestamp": 1746529940143,
+        "session_ids": ["b381982c-c5ff-4989-84ca-f8131afe9a31"],
+        "note": "Typed a message in chat, went to user profile, edited organization name,  came back and tried to update with an empty name, save did not react.",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "a1ce557d-6dec-48a0-a1f8-a3a4bbcec884",
+        "start_timestamp": 1746530159608,
+        "end_timestamp": 1746530246608,
+        "session_ids": ["ffac7621-7b85-40b2-988d-69828cb648e9"],
+        "note": "Typed a message in chat, went to user profile, edited organization name,  came back and tried to update with an empty name, save did not react.",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "de79cbbb-418e-4d0d-bd06-d77f24c95435",
+    "start_timestamp": 1746530834551,
+    "end_timestamp": 1746530930551,
+    "session_ids": ["357e777e-58f7-4182-8283-2809722ae4e4"],
+    "note": "Went and created a new user in the organization with the name test, space button does not react), then tried to craete a new user with the same name, got an error, deleted the user.",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "a9013227-bd99-4ddd-9db4-41256d1e1ed6",
+        "start_timestamp": 1746531088809,
+        "end_timestamp": 1746531211809,
+        "session_ids": ["b5685981-df99-40f4-a461-a22dfb659a2e"],
+        "note": "Went and created a new user in the organization with the name test, space button does not react), then tried to craete a new user with the same name, got an error, deleted the user.",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "658732f5-de23-4b62-a7b3-6b42232a2b22",
+        "start_timestamp": 1746531279976,
+        "end_timestamp": 1746531349976,
+        "session_ids": ["9bacc743-a287-465a-b6f0-201ed65f6dd4"],
+        "note": "Went and created a new user in the organization with the name test, space button does not react), then tried to craete a new user with the same name, got an error, deleted the user.",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "ae20bceb-d771-4167-a5b4-f8f6385c5176",
+    "start_timestamp": 1746531554110,
+    "end_timestamp": 1746531669110,
+    "session_ids": ["c56c23ee-7ed1-43c2-8edc-c8658cad6bbb"],
+    "note": "Went and tried to create a new token using 02/29/2027 (impossible date). Create button does not react",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "2d5f85be-d532-493f-949f-75d12bb27a2a",
+        "start_timestamp": 1746531832093,
+        "end_timestamp": 1746531899093,
+        "session_ids": ["46f70718-7d6f-44b5-bac7-93e4374dabcf"],
+        "note": "Went and tried to create a new token using 02/29/2027, 2008, etc (impossible date). Create button does not react",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "fad07534-befb-4cb3-93f5-569f6de58ebc",
+        "start_timestamp": 1746532323508,
+        "end_timestamp": 1746532369508,
+        "session_ids": ["a3358ec5-ee43-4ec9-9d04-26b99acfb631"],
+        "note": "Went and tried to create a new token using 02/29/2027, 2008, etc (impossible date). Create button does not react",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "0bf58f91-eaa1-4a6c-a232-25d1fd361bf9",
+        "start_timestamp": 1747737194480,
+        "end_timestamp": 1747737295480,
+        "session_ids": ["d1d361a7-2bac-47e0-a109-de0f60de72bd"],
+        "note": "Went and tried to create a new token using 02/29/2027, 2439, etc (impossible dates). Create button does not react",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "11d8eb4c-fd26-4d4f-b572-60627e6bfff3",
+    "start_timestamp": 1746532504152,
+    "end_timestamp": 1746532549152,
+    "session_ids": ["51eb5527-cd7f-4f03-845f-ee940fae14aa"],
+    "note": "Went into organization setting, tried to save empty organization description a few times, could not do it, typed something, and saved it",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "7de9d15d-f9bc-4a85-a350-9fa081ed4d45",
+        "start_timestamp": 1746532710213,
+        "end_timestamp": 1746532799213,
+        "session_ids": ["a4347572-724c-4a12-b0dc-bea458a25a84"],
+        "note": "Went into organization setting, tried to save empty organization description a few times, could not do it, typed something, saved it, then again tried to save empty organization description, could not do it",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "cda0b11e-d351-4008-a427-a3da8f15e91c",
+        "start_timestamp": 1746532886839,
+        "end_timestamp": 1746532955839,
+        "session_ids": ["7abb66a2-05c2-46a5-9083-0c9b897d42d5"],
+        "note": "Went into organization setting, tried to save empty organization description a few times, could not do it, typed something, in armenian, saved it, then again tried to save empty organization description, could not do it",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "386b7c1d-904b-4208-af4d-ac6bc45013fb",
+        "start_timestamp": 1747737633035,
+        "end_timestamp": 1747737719035,
+        "session_ids": ["cf8d7ae8-cd12-467e-8f9a-ae223e2bc3b0"],
+        "note": "Went into organization setting, tried to save empty organization description a few times, could not do it, typed something, in armenian, saved it, then again tried to save empty organization description, could not do it",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "65a9d168-9825-469d-a21d-71f40bdb4460",
+    "start_timestamp": 1747046003022,
+    "end_timestamp": 1747046095022,
+    "session_ids": ["a90ddb48-94dc-4b91-9db7-8faf68a7f089"],
+    "note": "Went to permissions, , billing and usage, moved the slider a few times, checked the monthly billing, opened 'contanct us' chose some hour, and tried to confirm without entering mandatory fields, confirm button does not react",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "adbd4629-7c16-425d-86df-b06a974815ec",
+        "start_timestamp": 1747046281407,
+        "end_timestamp": 1747046349407,
+        "session_ids": ["f14e11e6-e810-4bad-91d5-cd3b592c5f32"],
+        "note": "Went into api keys, etc, organization setting, moved the slider a few times, checked the monthly billing, opened 'contanct us' chose some hour, and tried to confirm without entering mandatory fields, confirm button does not react",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "6f1fa7ea-2800-413d-81d2-36fd37f3cd51",
+        "start_timestamp": 1747047256147,
+        "end_timestamp": 1747047313147,
+        "session_ids": ["70d4f940-2131-493a-93a4-b21a58c6a0eb"],
+        "note": "Went into api keys, etc, organization setting, moved the slider a few times, checked the monthly billing, opened 'contanct us' chose some hour, and tried to confirm without entering mandatory fields, confirm button does not react",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "c15df7e5-7ed4-42f8-ae94-b76ecc607fb0",
+    "start_timestamp": 1747046789771,
+    "end_timestamp": 1747046849771,
+    "session_ids": ["56d7a0fb-207a-42ee-9dad-f5ed6244a3b0"],
+    "note": "Went to managed credentials, tried to create a new credential, used the federated credentials, entered some fields, switched to the other way, came back, the typed fields were gone, user has to type from scratch again.",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "08b9cc5d-df6f-4c92-8b35-fd1eab039982",
+        "start_timestamp": 1747047027127,
+        "end_timestamp": 1747047104127,
+        "session_ids": ["8b9b93f0-9867-426d-b723-62292419b629"],
+        "note": "Went to managed credentials, tried to create a new credential, used the federated credentials, entered some fields, switched to the other way, came back, the typed fields were gone, user has to type from scratch again.",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "a506ef2c-5be3-4f7c-bab9-deb4fcf02560",
+        "start_timestamp": 1747048024145,
+        "end_timestamp": 1747048100145,
+        "session_ids": ["15230bae-5b7d-4ffe-ad9d-e66309325b51"],
+        "note": "Went to managed credentials, tried to create a new credential, used the federated credentials, entered some fields, switched to the other way, came back, the typed fields were gone, user has to type from scratch again.",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "549fd17e-4893-4b90-a6cc-1dd2981296c0",
+        "start_timestamp": 1747745405980,
+        "end_timestamp": 1747745514980,
+        "session_ids": ["5dda1db6-51a5-4b73-9a13-6a2603290ca3"],
+        "note": "Went to managed credentials, tried to create a new credential, used the federated credentials, entered some fields, switched to the other way, came back, the typed fields were gone, user has to type from scratch again.",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "23617c63-2539-435c-8a88-3a8a1f785d62",
+    "start_timestamp": 1747048429339,
+    "end_timestamp": 1747048479339,
+    "session_ids": ["453ff88b-d202-4081-ae03-d96adf3fb239"],
+    "note": "Went to organization settings, and tried to upload custom icon a few times, could not do it",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "a05bdaf4-ec1d-4d5e-ba12-da01962a1e36",
+        "start_timestamp": 1747048562136,
+        "end_timestamp": 1747048629136,
+        "session_ids": ["ce5cae79-5006-45fc-ad07-899b2cc4c462"],
+        "note": "Went to org setting, tried to upload custom icon a few times, could not do it, left a comment...",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "aadfce32-e105-458e-9e97-bf2ec0eff709",
+        "start_timestamp": 1747049029807,
+        "end_timestamp": 1747049159807,
+        "session_ids": ["c9ec8a6d-47e0-4ee7-b08d-8a6e612fd612"],
+        "note": "Went to org setting, tried to upload custom icon a few times, could not do it, left a comment...",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "8f9bd03e-17f5-423b-b3d3-fa4948cc0ebe",
+    "start_timestamp": 1747736375763,
+    "end_timestamp": 1747736502763,
+    "session_ids": ["af2866b4-1736-44cf-b377-e7ea5dc72b6c"],
+    "note": "Typed a message in chat, tried to add a new organization, says that an organization with that name already exists",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "301ed48b-cf10-4831-bda0-d09d3785d5ce",
+        "start_timestamp": 1747736820072,
+        "end_timestamp": 1747736892072,
+        "session_ids": ["1d49fe4b-7a7b-47bd-a15c-83909afbc188"],
+        "note": "Typed a message in chat, tried to add a new organization, says that an organization with that name already exists",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "ee9ae6e0-d543-48c6-a6af-73ad0c4cb7ad",
+        "start_timestamp": 1747739348474,
+        "end_timestamp": 1747739448474,
+        "session_ids": ["99c0c7af-5493-4b52-998a-3867759e417f"],
+        "note": "Tried to add a new organization, says that an organization with that name already exists",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "93e4c036-5f1e-4159-a9f3-e3f6da5e0e73",
+        "start_timestamp": 1747739760966,
+        "end_timestamp": 1747739868966,
+        "session_ids": ["ae592909-f3da-4cfe-98fe-802175a62bf1"],
+        "note": "Typed something, switched the company, tried to add a new organization, says that an organization with that name already exists",
+        "company_id": "27"
+      }
+    ]
+  },
+  {
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "device_uuid": "f8c4138e-b73c-447a-8de6-e9a6d890bd68",
+    "start_timestamp": 1747743290187,
+    "end_timestamp": 1747743380187,
+    "session_ids": ["4d98a3a9-39f3-46f9-8b9f-8cf148c4284b"],
+    "note": "Went to organization settings, and tried to change the capitalization of the organization name a few times, the first letter is always capital letter!",
+    "company_id": "27",
+    "similar_sessions": [
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "6d93236f-6d17-4e7f-b0d8-f2e640851840",
+        "start_timestamp": 1747743854985,
+        "end_timestamp": 1747743952985,
+        "session_ids": ["68bbbeeb-c201-459e-befa-76aab08bb5f3"],
+        "note": "Went to organization settings, and tried to change the capitalization of the organization name a few times, the first letter is always capital letter!",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "0e17b4e2-69eb-40b1-b5e4-3da12fee9902",
+        "start_timestamp": 1747744440876,
+        "end_timestamp": 1747744520876,
+        "session_ids": ["51aab846-d570-4b2e-a9d0-ab8051e89227"],
+        "note": "Went to organization settings, and tried to change the capitalization of the organization name a few times, the first letter is always capital letter!",
+        "company_id": "27"
+      },
+      {
+        "user_id": "tigran.sargsyan@sailfishqa.com",
+        "device_uuid": "73359072-a0a9-4e8f-9f9e-d3a66b2310a1",
+        "start_timestamp": 1747745020086,
+        "end_timestamp": 1747745095086,
+        "session_ids": ["85a7978c-a34e-404d-8d9b-29c7414e54c9"],
+        "note": "Went to organization settings, and tried to change the capitalization of the organization name a few times, the first letter is always capital letter!",
+        "company_id": "27"
+      }
+    ]
+  }
+]

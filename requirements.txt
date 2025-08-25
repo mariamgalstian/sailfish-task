@@ -1,0 +1,5 @@
+sentence-transformers
+pymilvus
+numpy
+openai
+tqdm
