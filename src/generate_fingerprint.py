@@ -119,31 +119,55 @@ class FingerprintVectorizer:
         return filepath
 
 def generate_fingerprint(trace_content_list):
-    prompt = """Analyze this complete user interaction session and generate a human-readable fingerprint describing what the user did across all pages:
+    prompt = """You are given a structured trace of a complete multi-page user session. Produce a single-paragraph, human-readable fingerprint of what the user did.
 
-Rules:
-- Write in chronological order
-- Keep it in one paragraph, no headings or lists.
-- Summarize pages visited (by order), the key actions (clicks, searches, form submits, navigations) and their likely intent.
-- Collapse repetitive actions and continuous typing into one meaningful action.
-- Include only notable errors/exceptions and where they occurred; ignore stack details unless they changed the outcome.
-- Mention backend events only if they affected the user experience (e.g., save succeeded/failed, auth, long latency).
-- Redact any PII or secrets (tokens, emails, phone numbers) and ignore noise/heartbeats.
-- If data is missing or inconsistent, still summarize using what's available and say "some details unavailable."
-- End with: "Overall: <one short clause of session intent>."
+### Output Contract (must follow exactly)
+- One paragraph (3–6 sentences), past tense, strictly chronological.
+- Summarize pages visited (in order) and key actions (navigate, click, search, type, submit, select, upload/download, filter/sort).
+- Collapse repeated/rapid similar actions and continuous typing into one meaningful action.
+- Mention only outcome-changing errors/exceptions and where they occurred; ignore stack details unless they changed the user outcome.
+- Include backend events only if user-perceivable (e.g., save succeeded/failed, authentication result, notably slow response).
+- Do not output raw timestamps, IDs, CSS/XPath, stack traces, or field names; paraphrase.
+- Redact any PII or secrets (emails, phones, tokens, addresses, credit cards) as [REDACTED].
+- If data is missing or inconsistent, still summarize and include the phrase "some details unavailable".
 
+### Style
+- Be concise and specific (avoid filler like “the user then proceeded to…”).
+- Prefer action verbs: navigated, opened, viewed, searched, filtered, typed, submitted, selected, added, removed, uploaded, downloaded, scrolled, authenticated, saved, checked out.
+- Refer to the user as “the user”.
+
+### Tiny Example (for format only; do not copy wording)
+Input (abbrev):
+--- Page 1: /home ---
+User Actions:
+- click: 'Products' (at 12:00)
+Backend Events:
+- fetch: GET /api/products 200
+--- Page 2: /search?q=router ---
+User Actions:
+- type: 'router' (at 12:02)
+Exceptions:
+- Function 'search' in 'views.py' line 42: TimeoutError
+Backend Events:
+- save: POST /cart 201
+
+Valid Output (one paragraph):
+"From the home page the user navigated to products, searched for a router, and added an item to the cart; a search timeout occurred on the results page but the cart save later succeeded, indicating intermittent latency. Overall: product discovery and add-to-cart."
+
+### Session Trace
+The structured session appears below. Do not echo it verbatim; synthesize a concise narrative per the Output Contract.
 
 Complete Session Data:
 """
-    
+
     for i, trace_content in enumerate(trace_content_list):
         page_url = trace_content.get("page_url", "")
         user_actions = trace_content.get("user_actions", [])
         exceptions = trace_content.get("exceptions", [])
         backend_events = trace_content.get("backend_events", [])
-        
+
         prompt += f"\n--- Page {i+1}: {page_url} ---\n"
-        
+
         if user_actions:
             prompt += "User Actions:\n"
             for action in user_actions:
@@ -151,7 +175,7 @@ Complete Session Data:
                 text_content = action.get("text_content", "")
                 timestamp = action.get("timestamp", "")
                 prompt += f"- {action_type}: '{text_content}' (at {timestamp})\n"
-        
+
         if exceptions:
             prompt += "Exceptions:\n"
             for exc in exceptions:
@@ -160,31 +184,34 @@ Complete Session Data:
                 line = exc.get("line", "")
                 message = exc.get("message", "")
                 prompt += f"- Function '{function}' in '{file}' line {line}: {message}\n"
-        
+
         if backend_events:
             prompt += "Backend Events:\n"
             for event in backend_events:
                 event_type = event.get("event_type", "")
                 data = event.get("data", "")
                 prompt += f"- {event_type}: {data}\n"
-    
-    prompt += """
-Generate a concise, human-readable summary of this complete user session. Focus on the following:
-1. What pages they visited and in what order
-2. What actions they performed (clicks, text input, navigation)
-3. Any errors or exceptions that occurred
-4. The backend events that occurred
 
-Format the response in a clear and concise manner that describes the user's complete journey through the application.
-Do not include any other information than the summary. The response should be in a paragraph format. No need to include any redundant titling or formatting."""
+    prompt += """
+Now write the fingerprint as a single paragraph only, following the Output Contract. Do not include headings, lists, quotes, timestamps, IDs, or any content other than the paragraph. Ensure it ends with 'Overall: ...' exactly once."""
 
     resp = client.chat.completions.create(
         model="gpt-4o-mini",
         messages=[
-            {"role": "system", "content": "You are an expert at analyzing user interaction traces and creating clear, human-readable summaries of complete user sessions."},
-            {"role": "user", "content": prompt}
+            {
+                "role": "system",
+                "content": (
+                    "You are a senior UX analyst who converts event traces into compact, chronological session fingerprints. "
+                    "Always follow the Output Contract precisely, avoid bullet points, and never reveal PII (use [REDACTED])."
+                ),
+            },
+            {"role": "user", "content": prompt},
         ],
-        max_tokens=1000
+        max_tokens=400,
+        temperature=0.2,
+        top_p=0.9,
+        frequency_penalty=0.2,
+        presence_penalty=0.0,
     )
     fingerprint_text = resp.choices[0].message.content.strip()
     print(fingerprint_text)

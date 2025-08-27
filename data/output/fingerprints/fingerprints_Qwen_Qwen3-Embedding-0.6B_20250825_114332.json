@@ -1,0 +1,3528 @@
+{
+  "a1f8a7fe-c49d-4008-a319-96fdf404ea04": {
+    "device_uuid": "a1f8a7fe-c49d-4008-a319-96fdf404ea04",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by interacting with the recordings page, clicking various elements multiple times without significant changes. They then navigated to the insights dashboard, where they triggered an exception and focused on the dashboard. Afterward, they returned to the main page and clicked on the recordings link again. Throughout the session, there were backend errors related to disabled button elements in the Tooltip component. Overall: user experienced errors while navigating insights.",
+    "compact": "pages:/recordings/e85dfbda-f388-40cd-b444-315bbda398d7,/insights/embedded/superset/dashboard/11,/ intents:browse actions:click('insights'),click('charts'),click('trigger exception #4'),click('dashboard'),click('recordings') backend:save_fail outcome:partial duration:s_30_120 overall:unknown tags:dev",
+    "search_fprint": {
+      "pages": [
+        "/recordings/e85dfbda-f388-40cd-b444-315bbda398d7",
+        "/insights/embedded/superset/dashboard/11/",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click('Insights')",
+        "click('Charts')",
+        "click('Trigger Exception #4')",
+        "click('Dashboard')",
+        "click('Recordings')"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "unknown",
+      "tags": [
+        "device:desktop",
+        "feature:insights"
+      ]
+    }
+  },
+  "14eba2aa-b5cf-4198-a0f6-232ebab2dc4f": {
+    "device_uuid": "14eba2aa-b5cf-4198-a0f6-232ebab2dc4f",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the insights dashboard, interacted with various elements, and repeatedly focused on the chart list. They encountered an exception related to a nested function, which was logged. The user then attempted to access the recordings section and triggered another exception related to a disabled button in the Tooltip component. Overall: user experienced errors while navigating insights.",
+    "compact": "pages:/insights/embedded/chart/list,/insights/embedded/dashboard/list intents:browse actions:click,focus backend:auth_ok outcome:partial duration:m_2_10 overall:unknown tags:feature:insights,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/chart/list",
+        "/insights/embedded/dashboard/list"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click",
+        "focus"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "auth_ok"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "unknown",
+      "tags": [
+        "feature:insights",
+        "device:desktop"
+      ]
+    }
+  },
+  "2f6d2e20-7c56-4ce9-98c1-5ece87330ef2": {
+    "device_uuid": "2f6d2e20-7c56-4ce9-98c1-5ece87330ef2",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the dashboard, interacted with the \"Trigger Exception #4\" multiple times, and attempted to access recordings. During this process, they encountered a backend error related to a disabled button in the Tooltip component. Overall: troubleshoot dashboard interactions.",
+    "compact": "pages:/insights/embedded/superset/dashboard/11,/insights/embedded/dashboard/list intents:browse actions:click(button),focus(element) errors:http_500 outcome:fail duration:s_30_120 overall:troubleshoot tags:device:desktop,feature:dashboard",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/superset/dashboard/11",
+        "/insights/embedded/dashboard/list"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(element)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "device:desktop",
+        "feature:dashboard"
+      ]
+    }
+  },
+  "214e0321-9f14-4818-b7f0-975a30a8b7dd": {
+    "device_uuid": "214e0321-9f14-4818-b7f0-975a30a8b7dd",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to /recordings, interacted with various elements, and focused on editing CSS properties. They then moved to /issues, where they focused on animation keyframes and clicked on specific elements. Finally, they accessed /issues/596, where they interacted with buttons and focused on various text fields, triggering backend events related to issue management and encountering a plugin error. Overall: user engaged with issue management features.",
+    "compact": "pages:/recordings,/issues,/issues/596 intents:browse actions:click(element),focus(element),textedit backend:save_ok,plugin_error outcome:success duration:s_30_120 overall:content_read tags:device:desktop,feature:issues",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/issues",
+        "/issues/596"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)",
+        "textedit"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_ok",
+        "plugin_error"
+      ],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:issues"
+      ]
+    }
+  },
+  "03a15231-3e73-487d-a9ec-6a25ec77dac1": {
+    "device_uuid": "03a15231-3e73-487d-a9ec-6a25ec77dac1",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the recordings page, focused on the recordings section, and then clicked on the issues tab. After that, they accessed a specific issue, where they encountered an error related to querying service details. The user continued to interact with the issue details, clicking on various occurrences and focusing on specific dates and times. They repeatedly clicked on the snooze option for notifications and attempted to trigger an exception multiple times. Overall: explore and manage issue notifications.",
+    "compact": "pages:/recordings,/issues,/issues/624 intents:browse actions:click(tab),navigate(/issues),click(issue),click(other_occurrences),click(snooze),click(trigger_exception) entities:doc:issue backend:save_fail outcome:partial duration:m_10_plus overall:unknown tags:flow:issues,feature:notifications,device",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/issues",
+        "/issues/624"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(tab)",
+        "navigate(/issues)",
+        "click(issue)",
+        "click(other_occurrences)",
+        "click(snooze)",
+        "click(trigger_exception)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "unknown",
+      "tags": [
+        "flow:issues",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "0ad39dc1-c676-43a4-b619-b0e8fe23c775": {
+    "device_uuid": "0ad39dc1-c676-43a4-b619-b0e8fe23c775",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user clicked on various elements on the announcements page, focusing on \"Feature Requests\" before navigating to the feature requests page. There, they clicked to submit a new feature request, interacted with the submission form, and encountered an exception related to missing credentials. Afterward, they focused on the dashboard and logs. Overall: user attempted to submit a feature request but faced backend issues.",
+    "compact": "pages:/announcements,/feature-requests,/ intents:browse,edit actions:click('hello'),click('feature requests'),click('submit a new feature request'),click('submit'),click('trigger exception #4'),click('dashboard'),click('logs') errors:auth_fail outcome:fail duration:s_30_120 overall:troubleshoot tags",
+    "search_fprint": {
+      "pages": [
+        "/announcements",
+        "/feature-requests",
+        "/"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click('Hello')",
+        "click('Feature Requests')",
+        "click('Submit a New Feature Request')",
+        "click('Submit')",
+        "click('Trigger Exception #4')",
+        "click('Dashboard')",
+        "click('Logs')"
+      ],
+      "entities": [],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "4bef14b9-ac98-4ea1-b869-4bd615f9fad8": {
+    "device_uuid": "4bef14b9-ac98-4ea1-b869-4bd615f9fad8",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the feature requests page, focused on submitting a new feature request, and clicked to submit it multiple times, encountering an error during the process. Afterward, they clicked on the dashboard to view additional information. Overall: submit a feature request and view dashboard.",
+    "compact": "pages:/insights/embedded/tablemodelview/list,/feature-requests,/dashboard intents:browse,submit actions:click(button),focus(input) entities:doc:feature_request errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:data_entry tags:flow:feature_requests,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/tablemodelview/list/",
+        "/feature-requests",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "submit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [
+        "doc:feature_request"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "3281065d-6219-40a5-addb-7912ee83ff02": {
+    "device_uuid": "3281065d-6219-40a5-addb-7912ee83ff02",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user focused on the 'Settings' page, clicked on various options including 'Recording' and 'General', and encountered multiple backend errors related to disabled button elements and input value handling. They also triggered an exception while interacting with the 'Recordings' section. Overall: user faced multiple errors while navigating settings.",
+    "compact": "pages:/recordings,/settings/setup,/settings/recording intents:browse actions:focus(element),click(element) backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/settings/setup",
+        "/settings/recording"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus(element)",
+        "click(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "46ed4b86-768f-477b-9851-db9f8cea933f": {
+    "device_uuid": "46ed4b86-768f-477b-9851-db9f8cea933f",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the feature requests page, interacted with various elements including \"Insights,\" \"SQL,\" and \"SQL Lab,\" but encountered a backend error related to plugin functionality. Subsequently, the user moved to the insights page, triggered an exception, and attempted to interact with the \"Recordings\" section, which also resulted in an error regarding a disabled button in a tooltip. Overall: encountered multiple errors during feature exploration.",
+    "compact": "pages:/feature-requests,/insights/embedded/superset/welcome intents:browse actions:click(insights),click(sql),click(sql_lab),click(trigger_exception),click(recordings) errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:feature:insights,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/feature-requests",
+        "/insights/embedded/superset/welcome"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(insights)",
+        "click(sql)",
+        "click(sql_lab)",
+        "click(trigger_exception)",
+        "click(recordings)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:insights",
+        "device:desktop"
+      ]
+    }
+  },
+  "63c3a82e-4bbf-4854-b2d6-280f749a1644": {
+    "device_uuid": "63c3a82e-4bbf-4854-b2d6-280f749a1644",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by clicking on various elements related to feature requests, including a button to submit a new feature request. They interacted with the interface, focusing on different components and clicking multiple times on the feature request submission area. During this process, they encountered several errors related to disabled buttons and exceptions triggered in the backend. Despite these issues, they continued to navigate through the feature request section. Overall: submit a feature request despite errors.",
+    "compact": "pages:/recordings,/feature-requests intents:browse,submit actions:click(button),focus(element) entities:doc:feature_request errors:validation backend:save_fail outcome:partial duration:s_30_120 overall:data_entry tags:flow:feature_requests,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/feature-requests"
+      ],
+      "intents": [
+        "browse",
+        "submit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(element)"
+      ],
+      "entities": [
+        "doc:feature_request"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "8a1ddc95-2ed5-4c5e-81a0-8b6b005f3a95": {
+    "device_uuid": "8a1ddc95-2ed5-4c5e-81a0-8b6b005f3a95",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by focusing on the 'Recordings' page, then navigated to 'Settings' and focused on various options within it. They clicked on 'General' and interacted with multiple elements, including saving settings and discarding changes. The user also engaged with privacy settings, attempting to record sensitive information, and triggered an exception during their session. Overall: explore settings and manage privacy options.",
+    "compact": "pages:/recordings,/settings,/settings/setup,/settings/recording intents:browse,edit actions:focus('recordings'),click(settings),focus('settings'),click(general),click(privacy),click(discard),click(record user's real name),click(trigger exception #1) entities:doc:settings outcome:success duration:m_2",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/settings",
+        "/settings/setup",
+        "/settings/recording"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "focus('Recordings')",
+        "click(Settings)",
+        "focus('Settings')",
+        "click(General)",
+        "click(Privacy)",
+        "click(Discard)",
+        "click(Record user's real name)",
+        "click(Trigger Exception #1)"
+      ],
+      "entities": [
+        "doc:settings"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:privacy",
+        "device:desktop"
+      ]
+    }
+  },
+  "8ba405d6-100b-43c4-a132-492675df5dd4": {
+    "device_uuid": "8ba405d6-100b-43c4-a132-492675df5dd4",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began at the homepage, clicked on user statistics, and navigated to the settings page. They focused on various settings, including webhook notifications and general notifications, before attempting to update capture settings. During this process, they encountered multiple backend errors related to undefined functions and validation issues while trying to save their changes. The user also interacted with the frontend settings and returned to the recording settings page. Overall: encountered errors while updating settings.",
+    "compact": "pages:/,/settings,/settings/setup,/settings/notifications,/settings/recording intents:browse,edit actions:click(statistics),navigate(/settings),focus(setting),click(setting),click(save) errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:troubleshoot tags:flow:settings,device:de",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/settings",
+        "/settings/setup",
+        "/settings/notifications",
+        "/settings/recording"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(statistics)",
+        "navigate(/settings)",
+        "focus(setting)",
+        "click(setting)",
+        "click(save)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "6392b7a3-44c5-422c-bd10-636b991b8aba": {
+    "device_uuid": "6392b7a3-44c5-422c-bd10-636b991b8aba",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through various settings pages, starting from the insights chart list, then accessing the setup page where they focused on and clicked on the 'Frontend' and 'General' sections. They encountered a backend error related to a null value in a component. Afterward, they moved to the recording settings, focusing on 'Inline Images' and attempting to save multiple times, which led to several backend errors regarding the update capture settings function. The session continued with further interactions in the setup and recording pages. Overall: encountered multiple backend errors during settings adjustments.",
+    "compact": "pages:/insights/embedded/chart/list,/settings/setup,/settings/recording intents:browse actions:click(settings),click(frontend),click(general),click(inline_images),click(save) errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:troubleshoot tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/chart/list/",
+        "/settings/setup",
+        "/settings/recording"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(settings)",
+        "click(frontend)",
+        "click(general)",
+        "click(inline_images)",
+        "click(save)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "ac61856d-a446-4485-9e1f-e2b4fbba9dce": {
+    "device_uuid": "ac61856d-a446-4485-9e1f-e2b4fbba9dce",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the notifications settings page, attempted to add a webhook multiple times, and clicked 'Save' several times, but encountered repeated errors related to JSON processing during the update of notification settings. After these attempts, the user navigated back to the main settings page. Overall: encountered errors while updating notification settings.",
+    "compact": "pages:/settings/notifications,/ intents:edit,browse actions:click(add_webhook),click(save),navigate(/),click(settings) errors:validation backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/notifications",
+        "/"
+      ],
+      "intents": [
+        "edit",
+        "browse"
+      ],
+      "actions": [
+        "click(add_webhook)",
+        "click(save)",
+        "navigate(/)",
+        "click(settings)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "1cb56504-e493-46cf-8bcd-dc2069d0bad4": {
+    "device_uuid": "1cb56504-e493-46cf-8bcd-dc2069d0bad4",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, focused on and clicked the \"Webhook Notification Settings,\" then moved to the notifications settings page where they attempted to add a webhook. Multiple clicks on the \"Save\" button were made, but they encountered a backend error related to JSON processing, which prevented the successful update of notification settings. The user then returned to the webhook settings and subsequently clicked on the dashboard and DB settings. Overall: encountered errors while updating notification settings.",
+    "compact": "pages:/settings/setup,/settings/notifications,/settings/notifications,/,/dashboard intents:browse,edit actions:click(webhook notification settings),click(add webhook+),click(save),click(cancel),click(db settings),click(dashboard) errors:validation backend:save_fail outcome:fail duration:s_30_120 ove",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/settings/notifications",
+        "/settings/notifications",
+        "/",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(Webhook Notification Settings)",
+        "click(Add Webhook+)",
+        "click(Save)",
+        "click(Cancel)",
+        "click(DB Settings)",
+        "click(Dashboard)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "82487076-7fec-4169-b39f-5c3f7ba69806": {
+    "device_uuid": "82487076-7fec-4169-b39f-5c3f7ba69806",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page, clicked on various options including 'Frontend Configuration Documentation', 'Install / Setup', 'Notifications', and 'Integrations', and interacted with the 'Webhook Notification Settings'. After navigating to the notifications settings page, the user attempted to add a webhook, clicked 'Save' multiple times, and also interacted with the 'Discard' option. However, there were multiple errors related to GraphQL requests during the session. Overall: user engaged with notification settings but faced errors.",
+    "compact": "pages:/settings/setup,/settings/notifications intents:browse,edit actions:click(button),focus(input) entities:doc:webhook errors:http_500 outcome:partial duration:m_2_10 overall:data_entry tags:flow:notifications,feature:webhooks,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/settings/notifications"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [
+        "doc:webhook"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:notifications",
+        "feature:webhooks",
+        "device:desktop"
+      ]
+    }
+  },
+  "0ec14a66-9353-47d4-a8da-2bcc099639c9": {
+    "device_uuid": "0ec14a66-9353-47d4-a8da-2bcc099639c9",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the dashboard, focused on the 'Feature Requests' section, and clicked to view it. They then accessed the settings page, specifically the 'Email Notification Settings,' and later focused on the 'Webhook Notification Settings.' The user attempted to save various webhook configurations multiple times, encountering repeated errors related to JSON handling in the backend. Overall: troubleshooting webhook notification settings.",
+    "compact": "pages:/,/feature-requests,/settings,/settings/setup,/settings/notifications intents:browse,edit actions:focus('feature requests'),click('feature requests'),click('settings'),focus('settings'),click('email notification settings'),focus('email notification settings'),click('webhook notification settin",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/feature-requests",
+        "/settings",
+        "/settings/setup",
+        "/settings/notifications"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "focus('Feature Requests')",
+        "click('Feature Requests')",
+        "click('Settings')",
+        "focus('Settings')",
+        "click('Email Notification Settings')",
+        "focus('Email Notification Settings')",
+        "click('Webhook Notification Settings')",
+        "focus('Webhook Notification Settings')",
+        "click('Save')"
+      ],
+      "entities": [
+        "doc:webhook_settings"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "feature:webhooks",
+        "device:desktop"
+      ]
+    }
+  },
+  "c78de7e7-4927-4afc-9442-99780bd2ece8": {
+    "device_uuid": "c78de7e7-4927-4afc-9442-99780bd2ece8",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, focused on the Webhook Notification Settings, and attempted to add a webhook. They clicked multiple times on various elements, including the 'Save' button, but encountered repeated errors related to JSON object handling during the GraphQL request for updating notification settings. Despite these issues, the user persisted in their actions. Overall: encountered errors while trying to save webhook settings.",
+    "compact": "pages:/settings/setup,/settings/notifications intents:browse,edit actions:click(webhook notification settings),click(add webhook),click(save) errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:data_entry tags:flow:settings,feature:webhooks,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/settings/notifications"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(Webhook Notification Settings)",
+        "click(Add Webhook)",
+        "click(Save)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:webhooks",
+        "device:desktop"
+      ]
+    }
+  },
+  "c9f17b34-013d-49e8-8095-f35574d8aa84": {
+    "device_uuid": "c9f17b34-013d-49e8-8095-f35574d8aa84",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, interacted with various elements including clicking on options and focusing on fields, and edited text related to issue statuses. They explored specific issues, clicked on logs, and returned to the issues page multiple times, indicating a thorough examination of the issue details. Overall: engage with issue tracking.",
+    "compact": "pages:/issues,/issues/594,/issues/617,/issues/605 intents:browse actions:click(option),focus(field),textedit(value) entities:doc:issue outcome:success duration:s_30_120 overall:content_read tags:flow:issue_tracking,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/issues/594",
+        "/issues/617",
+        "/issues/605"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(option)",
+        "focus(field)",
+        "textedit(value)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "flow:issue_tracking",
+        "device:desktop"
+      ]
+    }
+  },
+  "ab916e79-29e1-4cc0-bdf6-53d5b3aa4e3f": {
+    "device_uuid": "ab916e79-29e1-4cc0-bdf6-53d5b3aa4e3f",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, interacted with various elements including selecting dates and pagination options, and focused on specific issues. They then accessed individual issue details, attempted to edit statuses, and returned to the issues list multiple times. Throughout the session, there were backend events indicating issues with fetching autocomplete data due to missing credentials. Overall: user engaged with issue management features.",
+    "compact": "pages:/issues,/issues/618,/issues/597,/logs intents:browse,edit actions:click(element),focus(element),textedit(input) entities:doc:issue errors:auth_fail backend:save_fail outcome:partial duration:m_2_10 overall:troubleshoot tags:flow:issue_management,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/issues/618",
+        "/issues/597",
+        "/logs"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)",
+        "textedit(input)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:issue_management",
+        "device:desktop"
+      ]
+    }
+  },
+  "86b4bc9a-33c9-44a1-8bc8-09dff1d1d3e7": {
+    "device_uuid": "86b4bc9a-33c9-44a1-8bc8-09dff1d1d3e7",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by interacting with the recordings page, focusing on various elements and clicking through options, including a specific recording. They then navigated to the issues page, where they clicked on unresolved issues and interacted with the interface to edit details. The user encountered backend errors related to disabled elements and DOM nesting issues during their session. Afterward, they returned to the recordings page and continued to explore the triages section. Overall: navigate and interact with recordings and issues.",
+    "compact": "pages:/recordings,/issues,/issues/580 intents:browse,edit actions:click(recording),click(issue),click(unresolved),textedit(detail) entities:doc:recording,doc:issue errors:validation backend:save_fail outcome:partial duration:m_2_10 overall:troubleshoot tags:feature:recordings,feature:issues,device:d",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/issues",
+        "/issues/580"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(recording)",
+        "click(issue)",
+        "click(unresolved)",
+        "textedit(detail)"
+      ],
+      "entities": [
+        "doc:recording",
+        "doc:issue"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:recordings",
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "cd97e2e7-ee7e-4325-8996-2a0595b12837": {
+    "device_uuid": "cd97e2e7-ee7e-4325-8996-2a0595b12837",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, focused on an issue from five days ago, and clicked to edit it. They attempted to save changes multiple times, experiencing some interaction issues, including a double-click on the save button. Afterward, they canceled the edit and returned to the dashboard. Finally, they accessed the insights and dashboards sections. Overall: edit and manage issues.",
+    "compact": "pages:/,/issues,/issues/624,/dashboard intents:browse,edit actions:click(issues),click(624),click(edit issue),click(save),click(cancel),click(dashboard),click(insights),click(dashboards) errors:http_500 backend:save_fail outcome:partial duration:s_30_120 overall:data_entry tags:flow:issues,feature:e",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/issues",
+        "/issues/624",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(issues)",
+        "click(624)",
+        "click(Edit Issue)",
+        "click(Save)",
+        "click(Cancel)",
+        "click(Dashboard)",
+        "click(Insights)",
+        "click(Dashboards)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issues",
+        "feature:edit",
+        "device:desktop"
+      ]
+    }
+  },
+  "b8fc3258-3b2c-4f16-b2cb-968a421c5f14": {
+    "device_uuid": "b8fc3258-3b2c-4f16-b2cb-968a421c5f14",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, focused on the 'Issues' section, and clicked to view issues. They then accessed a specific issue, attempted to save changes multiple times, and edited the text before ultimately canceling the action. Some details were not available. Overall: manage and edit issues.",
+    "compact": "pages:/settings/setup,/issues,/issues/596 intents:browse,edit actions:click(issues),navigate(/issues),click(edit_issue),click(save),click(cancel),click(recordings),textedit entities:doc:issue outcome:success duration:s_30_120 overall:data_entry tags:flow:issues,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/issues",
+        "/issues/596"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(issues)",
+        "navigate(/issues)",
+        "click(edit_issue)",
+        "click(save)",
+        "click(cancel)",
+        "click(recordings)",
+        "textedit"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "3872a1eb-b54e-4f47-87af-aa8aa1743c14": {
+    "device_uuid": "3872a1eb-b54e-4f47-87af-aa8aa1743c14",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, focused on various elements, and clicked on 'Edit Issue' to modify an issue. Afterward, they attempted to save changes multiple times but encountered an exception indicating multiple service identifiers. The user then clicked 'Cancel' and explored the 'Recordings' section, making a text edit before concluding the session. Overall: edit and manage issues.",
+    "compact": "pages:/,/issues,/issues/625 intents:browse,edit actions:click(issues),focus(issue),click(edit_issue),click(save),click(cancel),click(recordings),textedit(text) entities:doc:issue errors:http_500 backend:save_fail outcome:partial duration:s_30_120 overall:data_entry tags:flow:issues,feature:edit,devi",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/issues",
+        "/issues/625"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(issues)",
+        "focus(issue)",
+        "click(edit_issue)",
+        "click(save)",
+        "click(cancel)",
+        "click(recordings)",
+        "textedit(text)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issues",
+        "feature:edit",
+        "device:desktop"
+      ]
+    }
+  },
+  "9867e246-a94a-4ac1-8370-da05b3756251": {
+    "device_uuid": "9867e246-a94a-4ac1-8370-da05b3756251",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, clicked on various elements, and focused on an issue before selecting \"Automatically.\" They then proceeded to edit an issue, clicked \"Save\" multiple times, and ultimately canceled the action. Afterward, they accessed the announcements page, focused on it, and clicked on \"Settings.\" Overall: user engaged with issue editing and announcements.",
+    "compact": "pages:/issues,/issues/602,/announcements intents:browse,edit actions:click(button),focus(element),double-click(element) entities:doc:issue outcome:success duration:s_30_120 overall:data_entry tags:flow:issue_management,feature:announcements,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/issues/602",
+        "/announcements"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(element)",
+        "double-click(element)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issue_management",
+        "feature:announcements",
+        "device:desktop"
+      ]
+    }
+  },
+  "9d869f16-aa47-4f8c-b233-83f7dadaf881": {
+    "device_uuid": "9d869f16-aa47-4f8c-b233-83f7dadaf881",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issue page, clicked on various elements, and focused on editing an issue. They attempted to save changes multiple times, encountered a cancel option, and interacted with the issue details. After several clicks and edits, they returned to the recordings section. Overall: editing an issue with multiple attempts.",
+    "compact": "pages:/issues/595,/issues,/issues/40 intents:browse,edit actions:navigate(/issues),click(edit),click(save),click(cancel) entities:doc:issue outcome:success duration:m_2_10 overall:data_entry tags:flow:issue_management,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues/595",
+        "/issues",
+        "/issues/40"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "navigate(/issues)",
+        "click(edit)",
+        "click(save)",
+        "click(cancel)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issue_management",
+        "device:desktop"
+      ]
+    }
+  },
+  "e2869b93-ac0b-41ba-90e4-7f796a442615": {
+    "device_uuid": "e2869b93-ac0b-41ba-90e4-7f796a442615",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the issue editing page, focused on the \"Edit Issue\" button, and clicked it multiple times. They attempted to save changes several times, encountering some focus shifts and clicks on various elements, including \"Cancel\" and \"Dashboard.\" After multiple interactions, they navigated back to the dashboard and later clicked on \"Recordings.\" Overall: edit and navigate issues.",
+    "compact": "pages:/issues/636,/,/issues intents:browse,edit actions:click(edit issue),click(save),click(cancel),navigate(/dashboard),click(recordings) outcome:success duration:m_2_10 overall:data_entry tags:flow:issue_edit,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues/636",
+        "/",
+        "/issues"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(Edit Issue)",
+        "click(Save)",
+        "click(Cancel)",
+        "navigate(/dashboard)",
+        "click(Recordings)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issue_edit",
+        "device:desktop"
+      ]
+    }
+  },
+  "5c5e315e-f596-4482-b08c-446039448327": {
+    "device_uuid": "5c5e315e-f596-4482-b08c-446039448327",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, interacted multiple times with elements, and then accessed a specific issue. They focused on editing the issue, clicked to save changes, and attempted to cancel the edit. After several interactions, they returned to the dashboard. Overall: edit and manage an issue.",
+    "compact": "pages:/issues,/issues/434,/dashboard intents:browse,edit actions:click('issues'),navigate(/issues/434),click('edit issue'),click('save'),click('cancel'),navigate(/dashboard) entities:doc:issue outcome:success duration:m_2_10 overall:data_entry tags:flow:issue_management,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/issues/434",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click('Issues')",
+        "navigate(/issues/434)",
+        "click('Edit Issue')",
+        "click('Save')",
+        "click('Cancel')",
+        "navigate(/dashboard)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:issue_management",
+        "device:desktop"
+      ]
+    }
+  },
+  "f70950fe-5ce3-471f-8775-41fe4236564e": {
+    "device_uuid": "f70950fe-5ce3-471f-8775-41fe4236564e",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the login page, clicked on 'Sign in with Google', and navigated through various sections including 'Recordings', 'Insights', and 'Settings'. They encountered an exception while trying to trigger a specific function and faced issues with missing credentials. Despite these challenges, they continued to explore the dashboard and logs. Overall: access account and explore features.",
+    "compact": "pages:/login,/dashboard,/recordings,/insights,/settings intents:login,browse actions:click(button),navigate(/dashboard),click(recordings),click(insights),click(settings) errors:http_500 backend:auth_ok,save_fail outcome:partial duration:m_2_10 overall:account_access tags:device:desktop,feature:dashb",
+    "search_fprint": {
+      "pages": [
+        "/login",
+        "/dashboard",
+        "/recordings",
+        "/insights",
+        "/settings"
+      ],
+      "intents": [
+        "login",
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "navigate(/dashboard)",
+        "click(recordings)",
+        "click(insights)",
+        "click(settings)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "auth_ok",
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "account_access",
+      "tags": [
+        "device:desktop",
+        "feature:dashboard"
+      ]
+    }
+  },
+  "8d72dfbb-0975-447a-b8b8-6d80d77ec720": {
+    "device_uuid": "8d72dfbb-0975-447a-b8b8-6d80d77ec720",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, interacted with various elements, and then moved to the announcements page, clicking on multiple announcements and focusing on the dashboard. They returned to the home page, where they engaged with user statistics and attempted to trigger an exception. During this session, there were backend errors related to missing files and exceptions triggered in the application. Overall: user explored features and encountered errors.",
+    "compact": "pages:/issues,/announcements,/ intents:browse actions:click(element),focus(element),double-click(element) errors:http_500 backend:save_fail outcome:fail duration:m_2_10 overall:troubleshoot tags:device:desktop,feature:issues",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/announcements",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)",
+        "double-click(element)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "device:desktop",
+        "feature:issues"
+      ]
+    }
+  },
+  "8997b877-3d6c-49e3-bac7-f60b5c49543d": {
+    "device_uuid": "8997b877-3d6c-49e3-bac7-f60b5c49543d",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began at the homepage, focused on and clicked the 'Announcements' section, then navigated to the announcements page where they interacted with various elements, including a welcome message and links to the dashboard. After accessing the dashboard, they clicked on 'Recordings' and later returned to the homepage, where they engaged with multiple statistics and features before triggering an exception related to a GraphQL request. Overall: navigate and interact with dashboard features.",
+    "compact": "pages:/,/announcements,/dashboard,/recordings intents:browse actions:click(announcements),click(link),navigate(/dashboard),click(recordings),click(statistics),click(trigger exception #2) errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:feature:dashboard,devi",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/announcements",
+        "/dashboard",
+        "/recordings"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(Announcements)",
+        "click(link)",
+        "navigate(/dashboard)",
+        "click(Recordings)",
+        "click(statistics)",
+        "click(Trigger Exception #2)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:dashboard",
+        "device:desktop"
+      ]
+    }
+  },
+  "d479de42-92ab-40af-9acc-0221a4ffa668": {
+    "device_uuid": "d479de42-92ab-40af-9acc-0221a4ffa668",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the homepage, clicked on 'Announcements,' and then accessed the announcements page where they interacted with various elements, including a welcome message and links. They then returned to the homepage, clicked on user statistics, and attempted to trigger an exception multiple times, which resulted in a standard exception being logged. Overall: user engaged with announcements and encountered an error.",
+    "compact": "pages:/,/announcements intents:browse actions:click(announcements),click(link),navigate(/announcements),click(dashboard),click(# of live users),click(trigger exception #2) errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:feature:announcements,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/announcements"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(Announcements)",
+        "click(link)",
+        "navigate(/announcements)",
+        "click(Dashboard)",
+        "click(# of Live Users)",
+        "click(Trigger Exception #2)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:announcements",
+        "device:desktop"
+      ]
+    }
+  },
+  "aa07a3b4-99ca-411b-8157-2dc2b5892bb8": {
+    "device_uuid": "aa07a3b4-99ca-411b-8157-2dc2b5892bb8",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, clicked on an issue, then focused on details before clicking another issue. After that, they interacted with the details of the second issue, triggering an exception and encountering a FloatingPointError during the process. They then switched views and clicked on the dashboard. Overall: encountered an error while viewing issue details.",
+    "compact": "pages:/issues,/issues/618,/issues/596,/issues/596 intents:browse actions:click(issue),focus(detail),click(issue),click(trigger_exception),click(view_switch),click(dashboard) entities:doc:issue errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:feature:issues,d",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/issues/618",
+        "/issues/596",
+        "/issues/596"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(issue)",
+        "focus(detail)",
+        "click(issue)",
+        "click(trigger_exception)",
+        "click(view_switch)",
+        "click(dashboard)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "29fea15e-5ca4-441d-886b-16b55e9ec330": {
+    "device_uuid": "29fea15e-5ca4-441d-886b-16b55e9ec330",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the announcements page, clicked on 'Issues,' and then accessed a specific issue page. They interacted with various elements related to the issue, including triggering an exception and focusing on error messages. Afterward, they returned to the dashboard and then to the logs page. Overall: encountered an exception while interacting with issues.",
+    "compact": "pages:/announcements,/issues,/issues/597,/ intents:browse actions:click(issues),click(597),click(local_only_switch),click(trigger_exception_2),click(dashboard),click(logs) errors:http_500 backend:save_fail outcome:fail duration:m_10_plus overall:troubleshoot tags:feature:issues,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/announcements",
+        "/issues",
+        "/issues/597",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(issues)",
+        "click(597)",
+        "click(local_only_switch)",
+        "click(trigger_exception_2)",
+        "click(dashboard)",
+        "click(logs)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "62cd9dab-d2ef-43fe-a71e-6434b6d01459": {
+    "device_uuid": "62cd9dab-d2ef-43fe-a71e-6434b6d01459",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by focusing on the initial page, then navigated to the /issues page, clicked on 'Logs', and encountered an error related to missing credentials. They proceeded to the /logs page, clicked on 'Triages', and then moved to the /triages page where they edited some text. After that, they accessed a specific triage at /triage/44, triggered an exception, and clicked back to the dashboard. Finally, they returned to the home page and accessed the settings, specifically the setup section for 'Sailfish'. Overall: navigate and troubleshoot issues.",
+    "compact": "pages:/,/issues,/logs,/triages,/triage/44,/settings/setup intents:browse actions:focus,click,navigate(/issues),navigate(/logs),navigate(/triages),navigate(/triage/44),navigate(/settings/setup) errors:http_500 outcome:partial duration:m_10_plus overall:troubleshoot tags:device:desktop,feature:setting",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/issues",
+        "/logs",
+        "/triages",
+        "/triage/44",
+        "/settings/setup"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus",
+        "click",
+        "navigate(/issues)",
+        "navigate(/logs)",
+        "navigate(/triages)",
+        "navigate(/triage/44)",
+        "navigate(/settings/setup)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "524e87c6-6523-4b30-a9c1-eeddcc90820a": {
+    "device_uuid": "524e87c6-6523-4b30-a9c1-eeddcc90820a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user started on the dashboard, navigated to the documentation, and clicked on insights, focusing on various elements. They then accessed the triages page, interacted with several elements, and edited time entries. Afterward, they opened a specific triage, triggered an exception, and attempted to create an issue related to it. Finally, they visited the recordings page and engaged with documentation and issues. Overall: navigate and interact with triage and documentation features.",
+    "compact": "pages:/,/triages,/triage/44,/recordings intents:browse,edit actions:click(insights),navigate(/triages),click(create_issue),navigate(/recordings) errors:http_500 backend:save_fail outcome:partial duration:m_10_plus overall:troubleshoot tags:flow:triage,feature:documentation,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/triages",
+        "/triage/44",
+        "/recordings"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(insights)",
+        "navigate(/triages)",
+        "click(create_issue)",
+        "navigate(/recordings)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:triage",
+        "feature:documentation",
+        "device:desktop"
+      ]
+    }
+  },
+  "31b59a16-90f9-49d7-887b-d914d31709eb": {
+    "device_uuid": "31b59a16-90f9-49d7-887b-d914d31709eb",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the triages page, clicked on documentation, and interacted with various elements, including editing text fields. They then accessed a specific triage, clicked through to recordings, and engaged with the AI summary and logs. An exception was triggered during this process, indicating a backend issue. Overall: user engaged with triage and documentation features.",
+    "compact": "pages:/,/triages,/triage/44,/recordings intents:browse actions:click(triages),click(documentation),click(44),click(navigate_to_recordings),click(ai_summary),click(logs_&_exceptions),click(trigger_exception_#0),click(issues) errors:http_500 backend:save_fail outcome:fail duration:s_30_120 overall:tro",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/triages",
+        "/triage/44",
+        "/recordings"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(triages)",
+        "click(documentation)",
+        "click(44)",
+        "click(navigate_to_recordings)",
+        "click(AI_summary)",
+        "click(Logs_&_Exceptions)",
+        "click(Trigger_Exception_#0)",
+        "click(Issues)"
+      ],
+      "entities": [],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:triage",
+        "feature:documentation",
+        "device:desktop"
+      ]
+    }
+  },
+  "56b2e3fd-222d-4a75-b223-5152dd83a645": {
+    "device_uuid": "56b2e3fd-222d-4a75-b223-5152dd83a645",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began at the homepage, focused on 'Sailfish' and 'Documentation', then clicked on 'Documentation' and 'Triages'. After navigating to the triages page, they encountered a JavaScript error and attempted to interact with various elements, including selecting options and clicking on items related to issues. They then accessed a specific triage, where they encountered multiple errors and focused on logs and exceptions. Overall: user faced multiple errors while navigating triages.",
+    "compact": "pages:/,/triages,/triage/44 intents:browse actions:focus(element),click(element) outcome:fail duration:m_10_plus overall:troubleshoot tags:device:desktop,feature:triages",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/triages",
+        "/triage/44"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus(element)",
+        "click(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "device:desktop",
+        "feature:triages"
+      ]
+    }
+  },
+  "8b17819a-6028-46e2-ae03-a28d01d0f050": {
+    "device_uuid": "8b17819a-6028-46e2-ae03-a28d01d0f050",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, focused on and clicked various notification settings, including Email and Webhook Notification Settings. They then accessed the recording settings, focusing on options related to recording personal information, and clicked multiple times on the 'Record user's real name' option. Afterward, they clicked on 'Install / Setup' and focused on the Dashboard before returning to the homepage and exploring 'Feature Requests.' Overall: explore and configure notification settings.",
+    "compact": "pages:/recordings,/settings/setup,/settings/notifications,/settings/recording,/ intents:browse actions:click(button),focus(element) outcome:success duration:s_30_120 overall:content_read tags:feature:notifications,feature:recording,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/settings/setup",
+        "/settings/notifications",
+        "/settings/recording",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "feature:notifications",
+        "feature:recording",
+        "device:desktop"
+      ]
+    }
+  },
+  "103ede8f-153b-4748-bfe8-9ae38ad6eb89": {
+    "device_uuid": "103ede8f-153b-4748-bfe8-9ae38ad6eb89",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, clicked on various options including 'Privacy' and 'Record user's real name,' and interacted with elements multiple times, including double-clicking and focusing on fields. They then returned to the setup page, repeated some actions, and finally accessed the dashboard and issues section. Overall: user engaged with privacy settings and dashboard features.",
+    "compact": "pages:/issues/647,/settings/setup,/settings/recording,/ intents:browse actions:click(settings),click(privacy),click(record user's real name),focus(privacy),focus(record user's real name),navigate(/dashboard),click(issues) outcome:success duration:m_2_10 overall:content_read tags:feature:settings,dev",
+    "search_fprint": {
+      "pages": [
+        "/issues/647",
+        "/settings/setup",
+        "/settings/recording",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(Settings)",
+        "click(Privacy)",
+        "click(Record user's real name)",
+        "focus(Privacy)",
+        "focus(Record user's real name)",
+        "navigate(/dashboard)",
+        "click(Issues)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "content_read",
+      "tags": [
+        "feature:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "51c7112a-64df-4c53-a038-6c2a188f2c34": {
+    "device_uuid": "51c7112a-64df-4c53-a038-6c2a188f2c34",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through several pages, starting from /issues where they clicked on various elements including 'Issue ID' and 'Last Seen', then moved to the dashboard. They subsequently accessed the homepage, clicked on 'Announcements' and 'Settings', and focused on those sections. The user then proceeded to /settings/setup to interact with 'Webhook Notification Settings', followed by /settings/notifications to focus on 'Privacy'. Finally, they explored /settings/recording, engaging multiple times with 'Record user’s real name' and other sensitive fields, before concluding their session on /recordings. Overall: navigate and configure settings.",
+    "compact": "pages:/issues,/,/settings/setup,/settings/notifications,/settings/recording,/recordings intents:browse actions:click(element),focus(element) outcome:success duration:m_2_10 overall:content_read tags:device:desktop,feature:settings",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/",
+        "/settings/setup",
+        "/settings/notifications",
+        "/settings/recording",
+        "/recordings"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "8e58a6d1-3aa6-4e85-896f-0ad246cbe2ab": {
+    "device_uuid": "8e58a6d1-3aa6-4e85-896f-0ad246cbe2ab",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the insights page, focused on 'Datasets', and then clicked on 'Settings'. After that, they moved to the settings setup page, focusing on 'General'. The user then accessed the recording settings, interacted with 'Inline Images', and attempted to replace a domain. They also engaged with privacy settings and discarded changes multiple times. Finally, the user focused on recording personal information fields, including a real name, and interacted with the dashboard. Overall: user navigated settings and recording options.",
+    "compact": "pages:/insights/embedded/tablemodelview/list,/settings/setup,/settings/recording intents:browse actions:focus(element),click(element),double_click(element) outcome:success duration:m_2_10 overall:content_read tags:feature:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/tablemodelview/list/",
+        "/settings/setup",
+        "/settings/recording"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus(element)",
+        "click(element)",
+        "double_click(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "content_read",
+      "tags": [
+        "feature:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "660db31e-72d7-4fd6-b0b6-2124c65c079d": {
+    "device_uuid": "660db31e-72d7-4fd6-b0b6-2124c65c079d",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the triages page, interacted with various elements, and clicked on an email address before moving to the settings page. They then focused on the Frontend section and proceeded to the Install / Setup area, where they clicked on Site Configuration. Afterward, they accessed the recordings page and returned to the settings to adjust email notification settings. The user encountered multiple exceptions related to GraphQL requests during their session. Overall: user engaged with settings and encountered errors.",
+    "compact": "pages:/triages,/settings/setup,/settings/configuration,/recordings,/settings/notifications intents:browse,edit actions:click(element),focus(element) entities:doc:notification_settings errors:http_500 outcome:partial duration:m_2_10 overall:troubleshoot tags:feature:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/triages",
+        "/settings/setup",
+        "/settings/configuration",
+        "/recordings",
+        "/settings/notifications"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)"
+      ],
+      "entities": [
+        "doc:notification_settings"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "56f7381f-a626-440f-aa65-138aea3b7099": {
+    "device_uuid": "56f7381f-a626-440f-aa65-138aea3b7099",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page, interacted with the Email and Webhook Notification Settings, and attempted to add a webhook multiple times. They faced issues with saving the settings, as indicated by repeated clicks on the 'Save' button without success. The user then accessed the dashboard and documentation, explored issues, and returned to the dashboard multiple times. Overall: encountered difficulties in saving notification settings.",
+    "compact": "pages:/settings/setup,/settings/notifications,/,/issues intents:browse,edit actions:click(button),focus(input),double-click(button),navigate(/) entities:doc:notification_settings backend:save_fail outcome:fail duration:m_2_10 overall:data_entry tags:flow:settings,feature:notifications,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/settings/notifications",
+        "/",
+        "/issues"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "double-click(button)",
+        "navigate(/)"
+      ],
+      "entities": [
+        "doc:notification_settings"
+      ],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "b782cc9c-2b38-4f8a-8e51-6d37295e8025": {
+    "device_uuid": "b782cc9c-2b38-4f8a-8e51-6d37295e8025",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the announcements page, clicked on settings, and then accessed the setup page where they interacted with the frontend configuration documentation. They focused on various settings and clicked on the insights and SQL options before moving to the notifications settings page. Here, they engaged with email notification settings and attempted to save changes multiple times, encountering issues with the save function. Finally, they returned to the logs page and then to the main documentation page, exploring different sections. Overall: user engaged with settings and attempted to save notification preferences.",
+    "compact": "pages:/announcements,/settings/setup,/settings/notifications,/logs,/ intents:browse actions:click(link),focus(element) backend:save_fail outcome:partial duration:m_10_plus overall:data_entry tags:flow:settings,feature:notifications,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/announcements",
+        "/settings/setup",
+        "/settings/notifications",
+        "/logs",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(link)",
+        "focus(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "e7f3fcf5-d4a4-4112-987e-814e6dd13e0a": {
+    "device_uuid": "e7f3fcf5-d4a4-4112-987e-814e6dd13e0a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the dashboard, accessed settings, and focused on various options including privacy and notifications. They repeatedly interacted with the notifications settings, attempting to save changes multiple times, but encountered issues with saving. Additionally, they explored logs and triages, with some exceptions noted during GraphQL requests. Overall: user attempted to configure notification settings.",
+    "compact": "pages:/,/settings/setup,/settings/recording,/settings/notifications,/logs,/triages intents:browse,edit actions:click(settings),focus(settings),click(privacy),click(notifications),click(save),click(discard),click(logs),click(triages) entities:category:settings,doc:notification backend:save_fail outco",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/settings/setup",
+        "/settings/recording",
+        "/settings/notifications",
+        "/logs",
+        "/triages"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(settings)",
+        "focus(settings)",
+        "click(privacy)",
+        "click(notifications)",
+        "click(save)",
+        "click(discard)",
+        "click(logs)",
+        "click(triages)"
+      ],
+      "entities": [
+        "category:settings",
+        "doc:notification"
+      ],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "d4ec606e-445b-420b-8bdb-292a2f8e08e7": {
+    "device_uuid": "d4ec606e-445b-420b-8bdb-292a2f8e08e7",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the notifications settings, focused on and clicked on 'Triages' and 'Issues', then proceeded to the issues page where they interacted with various elements, including clicking 'Show Snoozed' and 'Disabled'. They then accessed a specific issue, clicked on exception details, and interacted with the 'Next release' option before triggering an exception. Finally, they returned to the dashboard. Overall: user engaged with issue management features.",
+    "compact": "pages:/settings/notifications,/issues,/issues/639,/dashboard intents:browse actions:click(triages),click(issues),click(show snoozed),click(disabled),click(exception 1594),click(exception details),click(next release),click(trigger exception #3),click(dashboard) entities:doc:exception outcome:success ",
+    "search_fprint": {
+      "pages": [
+        "/settings/notifications",
+        "/issues",
+        "/issues/639",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(Triages)",
+        "click(Issues)",
+        "click(Show Snoozed)",
+        "click(Disabled)",
+        "click(Exception 1594)",
+        "click(Exception Details)",
+        "click(Next release)",
+        "click(Trigger Exception #3)",
+        "click(Dashboard)"
+      ],
+      "entities": [
+        "doc:exception"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "content_read",
+      "tags": [
+        "feature:notifications",
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "6f543f2c-ee91-46d6-92c0-61b09dc6ea4b": {
+    "device_uuid": "6f543f2c-ee91-46d6-92c0-61b09dc6ea4b",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings configuration page, clicked on various elements including the backend API URL, and accessed the issues section. They then explored specific issues, focusing on an exception dated 3/12/2025, and interacted with various occurrences related to that exception. The user attempted to snooze the issue and trigger additional exceptions, encountering multiple backend errors during their session. Overall: troubleshoot backend exceptions.",
+    "compact": "pages:/settings/configuration,/issues,/issues/625 intents:browse actions:click(element),focus(element),double_click(element),text_edit(input) entities:doc:issue,doc:exception errors:http_500 backend:save_fail outcome:fail duration:m_10_plus overall:troubleshoot tags:feature:issues,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/configuration",
+        "/issues",
+        "/issues/625"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)",
+        "double_click(element)",
+        "text_edit(input)"
+      ],
+      "entities": [
+        "doc:issue",
+        "doc:exception"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "91ce9a59-0afd-4c18-940f-11efc29d8ba0": {
+    "device_uuid": "91ce9a59-0afd-4c18-940f-11efc29d8ba0",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by focusing on the 'Submit a New Feature Request' button on the feature requests page, clicked it, and then navigated to the issues page. On the issues page, they interacted with the 'Show Resolved' option multiple times. They then clicked on specific issue details, including one that triggered an exception, and explored various options related to the issue. Finally, they returned to the homepage and accessed insights and database settings. Overall: explore and manage feature requests and issues.",
+    "compact": "pages:/feature-requests,/issues,/issues/594,/ intents:browse actions:focus(button),click(button),navigate(/issues),click(show_resolved),click(issue_detail),navigate(/),click(insights),click(db_settings) entities:doc:issue outcome:success duration:m_10_plus overall:content_read tags:flow:feature_requ",
+    "search_fprint": {
+      "pages": [
+        "/feature-requests",
+        "/issues",
+        "/issues/594",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus(button)",
+        "click(button)",
+        "navigate(/issues)",
+        "click(show_resolved)",
+        "click(issue_detail)",
+        "navigate(/)",
+        "click(insights)",
+        "click(db_settings)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "content_read",
+      "tags": [
+        "flow:feature_requests",
+        "feature:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "82af80cd-b526-40c2-b63b-9520a9c31bd6": {
+    "device_uuid": "82af80cd-b526-40c2-b63b-9520a9c31bd6",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, clicked on an issue labeled '595', and interacted with various elements including switches and occurrence information. They focused on different timestamps related to exceptions and triggered an exception through a GraphQL request. Overall: explore and manage issue details.",
+    "compact": "pages:/,/issues,/issues/595 intents:browse actions:click(issue),focus(element),click(switch),click(occurrence),click(trigger_exception) entities:doc:issue outcome:success duration:s_30_120 overall:content_read tags:flow:issues,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/issues",
+        "/issues/595"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(issue)",
+        "focus(element)",
+        "click(switch)",
+        "click(occurrence)",
+        "click(trigger_exception)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "flow:issues",
+        "device:desktop"
+      ]
+    }
+  },
+  "6c5544b4-3798-4d1c-9d0b-9c731423257d": {
+    "device_uuid": "6c5544b4-3798-4d1c-9d0b-9c731423257d",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the logs page, focused on the logs section, and then clicked on the triages link. After that, they interacted with the triages page by clicking on various elements and editing text fields. They then accessed a specific triage, clicked on the AI Summary, and explored logs and exceptions. The user attempted to create an issue but encountered multiple errors related to missing access tokens during the GraphQL request. They returned to the triages page and clicked on various items before finally navigating back to the dashboard. Overall: encountered issues while creating an engineering ticket.",
+    "compact": "pages:/logs,/triages,/triage/44,/triages,/ intents:browse,search actions:click(triages),click(manually),textedit(input),click(create_issue),click(save),click(cancel),navigate(/dashboard) entities:doc:issue errors:auth_fail backend:save_fail outcome:fail duration:m_10_plus overall:troubleshoot tags:f",
+    "search_fprint": {
+      "pages": [
+        "/logs",
+        "/triages",
+        "/triage/44",
+        "/triages",
+        "/"
+      ],
+      "intents": [
+        "browse",
+        "search"
+      ],
+      "actions": [
+        "click(triages)",
+        "click(manually)",
+        "textedit(input)",
+        "click(create_issue)",
+        "click(save)",
+        "click(cancel)",
+        "navigate(/dashboard)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:triage",
+        "feature:issue_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "e8f57507-ff1a-43ff-8a25-d20c775a0729": {
+    "device_uuid": "e8f57507-ff1a-43ff-8a25-d20c775a0729",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user started at the homepage, clicked on the settings message, and navigated to the \"Triages\" section. In the \"Triages\" page, they interacted with various elements, including clicking on \"Manually\" and editing time entries. They then accessed a specific triage, where they encountered multiple focus events and errors related to disabled button components and GraphQL requests failing due to missing access tokens. The user attempted to create an issue but faced repeated errors during the process. Overall: encountered issues while creating a triage.",
+    "compact": "pages:/,/triages,/triage/44 intents:browse,edit actions:click(button),navigate(/triages),click(add_to_triage),type(input),submit(form) entities:doc:triage errors:auth_fail backend:save_fail outcome:fail duration:m_10_plus overall:troubleshoot tags:flow:triage,feature:edit,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/triages",
+        "/triage/44"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "navigate(/triages)",
+        "click(add_to_triage)",
+        "type(input)",
+        "submit(form)"
+      ],
+      "entities": [
+        "doc:triage"
+      ],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:triage",
+        "feature:edit",
+        "device:desktop"
+      ]
+    }
+  },
+  "62c54e92-e9b6-4b9b-9443-c7af1df1205c": {
+    "device_uuid": "62c54e92-e9b6-4b9b-9443-c7af1df1205c",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user clicked on 'Examine' and interacted with various elements on the page, including focusing on 'Triage' and editing text fields. They then navigated to the Triage 45 page, clicked to create an issue, and attempted to save multiple times but encountered an error due to a missing access token. After several interactions, they clicked on 'Recordings' and 'Dashboard' to navigate away. Overall: encountered issues while creating an issue.",
+    "compact": "pages:/recordings/dd9fe8c3-2b63-40cf-8fd6-ad11219b0309,/triage/45 intents:browse,edit actions:click(button),focus(input),double_click(item),navigate(/triage/45),click(create_issue),click(save),click(cancel) errors:auth_fail outcome:fail duration:m_2_10 overall:troubleshoot tags:flow:issue_creation,d",
+    "search_fprint": {
+      "pages": [
+        "/recordings/dd9fe8c3-2b63-40cf-8fd6-ad11219b0309",
+        "/triage/45"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "double_click(item)",
+        "navigate(/triage/45)",
+        "click(create_issue)",
+        "click(save)",
+        "click(cancel)"
+      ],
+      "entities": [],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:issue_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "8d4216b0-1428-44f2-84ac-35df449a73c0": {
+    "device_uuid": "8d4216b0-1428-44f2-84ac-35df449a73c0",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user clicked on 'Auto-validate' multiple times on the logs page, focused on various elements, and attempted a search, which resulted in exceptions due to missing credentials. They then navigated to the triages page, clicked on 'Manually,' and edited several time entries. On the triage details page, they navigated back to the home page, logged in, and interacted with various features, including creating an issue and saving it multiple times, but encountered issues related to access tokens. Overall: user engaged with the system but faced multiple backend errors.",
+    "compact": "pages:/logs,/triages,/triage/45 intents:browse,edit actions:click(button),focus(input),textedit(input),navigate(/triages),navigate(/triage/45) entities:doc:issue errors:auth_fail backend:save_fail outcome:fail duration:m_2_10 overall:troubleshoot tags:flow:triage,feature:issue_creation,device:deskto",
+    "search_fprint": {
+      "pages": [
+        "/logs",
+        "/triages",
+        "/triage/45"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "textedit(input)",
+        "navigate(/triages)",
+        "navigate(/triage/45)"
+      ],
+      "entities": [
+        "doc:issue"
+      ],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:triage",
+        "feature:issue_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "26f3f3f9-7198-49ed-ba3d-aab254fc0ea1": {
+    "device_uuid": "26f3f3f9-7198-49ed-ba3d-aab254fc0ea1",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the integrations settings page, focused on the 'GitHub Integrate with' option, and then clicked on 'Recordings'. After that, they accessed the triages page, interacted with various elements, and encountered multiple exceptions related to missing access tokens while attempting to create an issue. They then returned to the main page, focusing on the 'Sailfish' option. Overall: encountered issues while attempting to create an issue.",
+    "compact": "pages:/settings/integrations,/recordings,/triages,/triage/45,/ intents:browse actions:focus('github integrate with'),click('github integrate with'),click('recordings'),click('triages'),click('create issue'),click('save'),click('close modal') errors:auth_fail outcome:fail duration:m_10_plus overall:t",
+    "search_fprint": {
+      "pages": [
+        "/settings/integrations",
+        "/recordings",
+        "/triages",
+        "/triage/45",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus('GitHub Integrate with')",
+        "click('GitHub Integrate with')",
+        "click('Recordings')",
+        "click('Triages')",
+        "click('Create Issue')",
+        "click('Save')",
+        "click('Close modal')"
+      ],
+      "entities": [],
+      "errors": [
+        "auth_fail"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "device:desktop",
+        "feature:integrations"
+      ]
+    }
+  },
+  "da551da2-3111-4a99-b4bf-20d376a0a39a": {
+    "device_uuid": "da551da2-3111-4a99-b4bf-20d376a0a39a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by accessing the welcome page, then navigated to the settings setup page where they focused on and clicked the Webhook Notification Settings. They proceeded to the notifications settings page, adding webhooks and saving their changes. After reviewing the dashboard and recordings, they returned to the settings setup multiple times to adjust webhook settings. The user also explored issues and email notification settings before returning to the settings setup once more. Overall: configure webhook notifications.",
+    "compact": "pages:/insights/embedded/superset/welcome,/settings/setup,/settings/notifications,/recordings,/,/issues intents:browse actions:click(settings),click(webhook_notification_settings),click(add_webhook),click(save),navigate(/recordings),navigate(/issues) entities:category:settings backend:save_ok outcom",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/superset/welcome",
+        "/settings/setup",
+        "/settings/notifications",
+        "/recordings",
+        "/",
+        "/issues"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(settings)",
+        "click(webhook_notification_settings)",
+        "click(add_webhook)",
+        "click(save)",
+        "navigate(/recordings)",
+        "navigate(/issues)"
+      ],
+      "entities": [
+        "category:settings"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "unknown",
+      "tags": [
+        "flow:settings",
+        "feature:webhook",
+        "device:desktop"
+      ]
+    }
+  },
+  "d5758c10-892d-4a1e-9cba-72aac46caed9": {
+    "device_uuid": "d5758c10-892d-4a1e-9cba-72aac46caed9",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by clicking on the \"Learn more about Recordings\" and \"Contact your Customer support\" links, then attempted to interact with the support email but faced issues with their email client. They navigated to the \"Settings\" page, focused on \"Install / Setup,\" and clicked on \"Webhook Notification Settings.\" Afterward, they explored the \"Notifications\" settings, focusing on various webhook options and ultimately clicked \"Save.\" The user returned to the \"Dashboard\" and interacted with multiple elements before revisiting the \"Settings\" and \"Notifications\" pages to add webhooks. Overall: user engaged with support and webhook settings.",
+    "compact": "pages:/recordings,/settings/setup,/settings/notifications,/ intents:browse actions:click(link),focus(element) entities:doc:support,category:webhook outcome:success duration:m_10_plus overall:content_read tags:feature:support,flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/recordings",
+        "/settings/setup",
+        "/settings/notifications",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(link)",
+        "focus(element)"
+      ],
+      "entities": [
+        "doc:support",
+        "category:webhook"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "content_read",
+      "tags": [
+        "feature:support",
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "dacc8b2a-a8a9-485b-8935-e209b37a1f93": {
+    "device_uuid": "dacc8b2a-a8a9-485b-8935-e209b37a1f93",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began at the welcome page, focused on and clicked 'Settings', then navigated to the setup page where they accessed 'Email Notification Settings' and 'Webhook Notification Settings'. They repeatedly interacted with the notifications page, attempting to add webhooks and save settings, which included multiple clicks and focuses on various elements. The user also accessed documentation and dashboards throughout their session. Overall: engaged in configuring notification settings.",
+    "compact": "pages:/insights/embedded/superset/welcome,/settings/setup,/settings/notifications,/feature-requests,/ intents:browse actions:click(settings),click(email_notification_settings),click(webhook_notification_settings),click(add_webhook),click(save),click(documentation),click(dashboards) outcome:success d",
+    "search_fprint": {
+      "pages": [
+        "/insights/embedded/superset/welcome",
+        "/settings/setup",
+        "/settings/notifications",
+        "/feature-requests",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(settings)",
+        "click(email_notification_settings)",
+        "click(webhook_notification_settings)",
+        "click(add_webhook)",
+        "click(save)",
+        "click(documentation)",
+        "click(dashboards)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "unknown",
+      "tags": [
+        "flow:settings",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "f67741b1-eb6d-4dfa-842c-9fb70f729d8d": {
+    "device_uuid": "f67741b1-eb6d-4dfa-842c-9fb70f729d8d",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by interacting with the settings page, focusing on various options and clicking through to the notifications section. They explored the webhook notification settings, adding multiple webhooks and adjusting authentication headers. The user encountered several clicks and focuses on the save button, indicating an attempt to finalize their settings. Overall: configure webhook notifications.",
+    "compact": "pages:/settings/setup,/settings/notifications intents:browse,edit actions:focus('notifications'),click('notifications'),click('install / setup'),click('recording'),click('email notification settings'),click('webhook notification settings'),click('add webhook+'),click('save') entities:category:notifi",
+    "search_fprint": {
+      "pages": [
+        "/settings/setup",
+        "/settings/notifications"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "focus('Notifications')",
+        "click('Notifications')",
+        "click('Install / Setup')",
+        "click('Recording')",
+        "click('Email Notification Settings')",
+        "click('Webhook Notification Settings')",
+        "click('Add Webhook+')",
+        "click('Save')"
+      ],
+      "entities": [
+        "category:notifications"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:notifications",
+        "device:desktop"
+      ]
+    }
+  },
+  "1205a87d-00b4-48ce-8082-a5f8dedf3493": {
+    "device_uuid": "1205a87d-00b4-48ce-8082-a5f8dedf3493",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user focused on the 'Logs' section multiple times before navigating to 'Settings' and clicking on 'Email Notification Settings.' They then explored 'Webhook Notification Settings' across different pages, attempting to add webhooks and save configurations. The user faced an exception related to missing credentials during this process. Afterward, they returned to the 'Dashboard' and continued to interact with various settings, including notifications and webhooks. Overall: manage webhook settings and notifications.",
+    "compact": "pages:/logs,/settings/setup,/settings/notifications,/recordings,/ intents:browse actions:focus(tab),click(setting),navigate(/settings),click(add_webhook),click(save) entities:category:notifications errors:http_500 backend:save_fail outcome:partial duration:m_10_plus overall:data_entry tags:flow:sett",
+    "search_fprint": {
+      "pages": [
+        "/logs",
+        "/settings/setup",
+        "/settings/notifications",
+        "/recordings",
+        "/"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "focus(tab)",
+        "click(setting)",
+        "navigate(/settings)",
+        "click(add_webhook)",
+        "click(save)"
+      ],
+      "entities": [
+        "category:notifications"
+      ],
+      "errors": [
+        "http_500"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:webhooks",
+        "device:desktop"
+      ]
+    }
+  },
+  "f31fc878-5dc8-466c-ba5e-74f3e5a10c5a": {
+    "device_uuid": "f31fc878-5dc8-466c-ba5e-74f3e5a10c5a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, clicked on 'Feature Requests' and 'Announcements' multiple times, then proceeded to the feature requests page. On this page, they attempted to submit a new feature request but encountered repeated validation errors due to the title or description being too long. Despite multiple attempts to submit, the user faced the same issue before finally navigating to the dashboard. Overall: encountered submission errors while trying to request a feature.",
+    "compact": "pages:/issues,/feature-requests,/dashboard intents:browse,submit actions:click(button),navigate(/feature-requests),click(submit),navigate(/dashboard) errors:validation outcome:fail duration:m_2_10 overall:data_entry tags:flow:feature_request,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/feature-requests",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "submit"
+      ],
+      "actions": [
+        "click(button)",
+        "navigate(/feature-requests)",
+        "click(submit)",
+        "navigate(/dashboard)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_request",
+        "device:desktop"
+      ]
+    }
+  },
+  "b546b94f-59c5-46d2-8eb8-815b19fae64a": {
+    "device_uuid": "b546b94f-59c5-46d2-8eb8-815b19fae64a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the triages page, focused on feature requests, and clicked to access the feature requests page. On this page, they attempted to submit a new feature request multiple times but encountered a validation error due to the input length exceeding the allowed limit. Despite several attempts to submit, the user was unable to complete the action successfully. Overall: failed to submit a feature request.",
+    "compact": "pages:/triages,/feature-requests intents:browse,submit actions:click(feature_requests),navigate(/feature-requests),click(submit) errors:validation outcome:fail duration:s_30_120 overall:data_entry tags:flow:feature_requests,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/triages",
+        "/feature-requests"
+      ],
+      "intents": [
+        "browse",
+        "submit"
+      ],
+      "actions": [
+        "click(feature_requests)",
+        "navigate(/feature-requests)",
+        "click(submit)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "7876790b-9fab-4076-89d7-30cb1ce7bf45": {
+    "device_uuid": "7876790b-9fab-4076-89d7-30cb1ce7bf45",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the dashboard, then focused on and clicked the 'Feature Requests' section. They attempted to submit a new feature request multiple times, encountering a validation error due to the title and description being too long. After several retries, they returned to the 'Recordings' page and then back to 'Feature Requests' to continue their interaction. Overall: user faced submission issues with feature requests.",
+    "compact": "pages:/,/feature-requests,/recordings intents:browse,submit actions:focus('dashboard'),click('feature requests'),click('submit a new feature request'),click('submit') errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:data_entry tags:flow:feature_requests,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/feature-requests",
+        "/recordings"
+      ],
+      "intents": [
+        "browse",
+        "submit"
+      ],
+      "actions": [
+        "focus('Dashboard')",
+        "click('Feature Requests')",
+        "click('Submit a New Feature Request')",
+        "click('Submit')"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "debb1d3d-b173-45e6-9f23-c91a421397f2": {
+    "device_uuid": "debb1d3d-b173-45e6-9f23-c91a421397f2",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the feature requests page, attempted to submit a new feature request multiple times, but encountered a validation error due to the input length exceeding the allowed limit. Despite several attempts to click the submit button and focus on the input fields, the submission failed repeatedly. Overall: failed to submit a feature request due to input validation.",
+    "compact": "pages:/,/feature-requests intents:browse,edit actions:click(button),focus(input),submit(form) errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:data_entry tags:flow:feature_requests,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/",
+        "/feature-requests"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "submit(form)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_requests",
+        "device:desktop"
+      ]
+    }
+  },
+  "d9ccf0ad-21db-43ef-aa8d-f0537acfd7b9": {
+    "device_uuid": "d9ccf0ad-21db-43ef-aa8d-f0537acfd7b9",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the issues page, clicked on 'Feature Requests', and then proceeded to the feature requests page. They attempted to submit a new feature request multiple times, encountering a validation error due to the title or description exceeding the character limit. Despite several attempts, the submission failed, and they eventually navigated to the dashboard. Overall: failed to submit a feature request.",
+    "compact": "pages:/issues,/feature-requests,/dashboard intents:browse,edit actions:click(button),navigate(/feature-requests),click(submit) errors:validation backend:save_fail outcome:fail duration:m_10_plus overall:data_entry tags:flow:feature_request,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/issues",
+        "/feature-requests",
+        "/dashboard"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "navigate(/feature-requests)",
+        "click(submit)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:feature_request",
+        "device:desktop"
+      ]
+    }
+  },
+  "0e26fdba-36da-4ab1-b871-87fc1e28464f": {
+    "device_uuid": "0e26fdba-36da-4ab1-b871-87fc1e28464f",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed their account settings, clicked on various options including 'API tokens' and 'User settings,' and attempted to save changes multiple times. They also engaged with the 'Org settings' and made several edits, ultimately clicking 'Save' repeatedly. Some actions were redundant, and the user faced no apparent errors during the session. Overall: manage account settings effectively.",
+    "compact": "pages:/organizations/tigransargsyan/account intents:browse,edit actions:click(manage_account),click(api_tokens),click(user_settings),click(account_info),click(org_settings),click(save),click(cancel),click(edit_description) backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/account"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(manage_account)",
+        "click(api_tokens)",
+        "click(user_settings)",
+        "click(account_info)",
+        "click(org_settings)",
+        "click(save)",
+        "click(cancel)",
+        "click(edit_description)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:account_management",
+        "device:desktop"
+      ]
+    }
+  },
+  "33673f28-e2e6-43e5-98f9-d83640f03add": {
+    "device_uuid": "33673f28-e2e6-43e5-98f9-d83640f03add",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through several pages, starting from the conversations page, then moved to the account settings, and made multiple clicks and focuses on user settings. They attempted to save changes several times, with some clicks on 'Save' and 'Cancel' options, indicating a focus on managing their account details. Overall: manage account settings.",
+    "compact": "pages:/conversations,/account,/settings/profile intents:browse,edit actions:click('user settings'),click('save'),click('cancel') backend:save_fail outcome:partial duration:s_30_120 overall:data_entry tags:flow:account_management,feature:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/conversations",
+        "/account",
+        "/settings/profile"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click('User settings')",
+        "click('Save')",
+        "click('Cancel')"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:account_management",
+        "feature:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "a1ce557d-6dec-48a0-a1f8-a3a4bbcec884": {
+    "device_uuid": "a1ce557d-6dec-48a0-a1f8-a3a4bbcec884",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by clicking on various options on the home page, including inquiries about \"what is Bosphor?\" and \"how are you.\" They then navigated to a conversation page, interacted with a description of the service, and dismissed prompts. Following this, the user accessed the settings page to edit their organization name and save changes multiple times. Finally, they visited the account page, where they attempted to edit their organization description and email address, saving changes repeatedly before canceling some actions. Overall: user engaged with account settings and made edits.",
+    "compact": "pages:/home,/conversations,/settings/profile,/account intents:browse,edit actions:click(option),navigate(/conversations),click(edit),submit(form),click(save),click(cancel) entities:doc:organization backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/conversations",
+        "/settings/profile",
+        "/account"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(option)",
+        "navigate(/conversations)",
+        "click(edit)",
+        "submit(form)",
+        "click(save)",
+        "click(cancel)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "de79cbbb-418e-4d0d-bd06-d77f24c95435": {
+    "device_uuid": "de79cbbb-418e-4d0d-bd06-d77f24c95435",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through several settings pages, including usage, managed credentials, and permissions, engaging in multiple clicks and focusing on various elements throughout the session. The user encountered a message indicating the need to enable JavaScript on multiple occasions. Overall: user explored settings with some technical prompts.",
+    "compact": "pages:/organizations/tigransargsyan/settings/usage,/organizations/tigransargsyan/settings/managed-credentials,/organizations/tigransargsyan/settings/permissions intents:browse actions:click(button),focus(element) outcome:success duration:s_0_30 overall:content_read tags:device:desktop,feature:settin",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/usage",
+        "/organizations/tigransargsyan/settings/managed-credentials",
+        "/organizations/tigransargsyan/settings/permissions"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(element)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_0_30",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "a9013227-bd99-4ddd-9db4-41256d1e1ed6": {
+    "device_uuid": "a9013227-bd99-4ddd-9db4-41256d1e1ed6",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through various settings pages, including managed credentials, account settings, profile settings, API tokens, and permissions. They interacted with multiple elements, focusing on input fields and clicking buttons, but encountered repeated prompts indicating the need to enable JavaScript. The session included attempts to add a user and manage permissions, with some details unavailable. Overall: manage user settings and permissions.",
+    "compact": "pages:/settings/managed-credentials,/account,/settings/profile,/apitoken,/settings/permissions intents:browse actions:click(button),focus(input) outcome:success duration:m_10_plus overall:unknown tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/settings/managed-credentials",
+        "/account",
+        "/settings/profile",
+        "/apitoken",
+        "/settings/permissions"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "unknown",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "658732f5-de23-4b62-a7b3-6b42232a2b22": {
+    "device_uuid": "658732f5-de23-4b62-a7b3-6b42232a2b22",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by interacting with the file upload interface, clicking multiple times on various elements without specific actions recorded. They then navigated to the organization settings page, focusing on permissions and attempting to add users to the organization. The user clicked on the \"Add user to org +\" button several times, engaged with the viewer settings, and encountered a JavaScript prompt. Overall: user engaged with organizational settings.",
+    "compact": "pages:/conversations,/organizations/settings/permissions intents:browse actions:click(button),focus(input),double-click(button) outcome:success duration:s_30_120 overall:content_read tags:device:desktop,feature:settings",
+    "search_fprint": {
+      "pages": [
+        "/conversations",
+        "/organizations/settings/permissions"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "double-click(button)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "ae20bceb-d771-4167-a5b4-f8f6385c5176": {
+    "device_uuid": "ae20bceb-d771-4167-a5b4-f8f6385c5176",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed their home page, clicked on the 'Activity' section multiple times, and dismissed a notification. They then navigated to the API token management page, where they focused on various elements and clicked to create a new API token. The user encountered multiple interactions related to setting expiration dates for the token and ultimately clicked to create the token several times, but details on success or failure were not available. Overall: manage API tokens effectively.",
+    "compact": "pages:/home,/organizations/tigransargsyan/apitoken intents:browse,edit actions:click(activity),click(dismiss),navigate(/apitoken),click(create_api_token) entities:doc:api_token outcome:success duration:m_2_10 overall:data_entry tags:flow:apitokens,feature:management,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organizations/tigransargsyan/apitoken"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(Activity)",
+        "click(Dismiss)",
+        "navigate(/apitoken)",
+        "click(Create_API_token)"
+      ],
+      "entities": [
+        "doc:api_token"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:apitokens",
+        "feature:management",
+        "device:desktop"
+      ]
+    }
+  },
+  "2d5f85be-d532-493f-949f-75d12bb27a2a": {
+    "device_uuid": "2d5f85be-d532-493f-949f-75d12bb27a2a",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the API token management page, clicked to create a new API token, and interacted with various elements on the page, including focusing on fields and clicking buttons multiple times. They attempted to create the token, experienced some focus shifts, and ultimately clicked to cancel the operation before finalizing the token creation. Overall: manage API tokens effectively.",
+    "compact": "pages:/organizations/tigransargsyan/apitoken intents:browse,edit actions:click(+create_api_token),focus(input),click(create_api_token),click(cancel) entities:doc:api_token outcome:abandoned duration:m_2_10 overall:data_entry tags:flow:apitoken,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/apitoken"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(+Create_API_token)",
+        "focus(input)",
+        "click(Create_API_token)",
+        "click(Cancel)"
+      ],
+      "entities": [
+        "doc:api_token"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "abandoned",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:apitoken",
+        "device:desktop"
+      ]
+    }
+  },
+  "fad07534-befb-4cb3-93f5-569f6de58ebc": {
+    "device_uuid": "fad07534-befb-4cb3-93f5-569f6de58ebc",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the home page, interacted with various elements, and then proceeded to the API token creation page. On this page, they focused on different fields, clicked to create an API token multiple times, and engaged with the expiration date settings. The user experienced some delays in response but ultimately aimed to finalize the API token creation. Overall: create an API token.",
+    "compact": "pages:/home,/organizations/apitoken intents:browse,edit actions:click(element),focus(field),double-click(button) entities:doc:api_token backend:latency_high outcome:partial duration:m_2_10 overall:data_entry tags:flow:apitoken,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organizations/apitoken"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(field)",
+        "double-click(button)"
+      ],
+      "entities": [
+        "doc:api_token"
+      ],
+      "errors": [],
+      "backend": [
+        "latency_high"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:apitoken",
+        "device:desktop"
+      ]
+    }
+  },
+  "0bf58f91-eaa1-4a6c-a232-25d1fd361bf9": {
+    "device_uuid": "0bf58f91-eaa1-4a6c-a232-25d1fd361bf9",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the profile settings page, focused on the \"API tokens\" section, and attempted to create a new API token. They clicked multiple times on the \"Create API token\" button, interacted with various fields, and faced issues related to JavaScript requirements. After several attempts, they focused on the expiration date and token name fields but ultimately canceled the operation. They then accessed user settings. Overall: create and manage API tokens.",
+    "compact": "pages:/organizations/settings/profile,/organizations/apitoken intents:browse,edit actions:click(api_tokens),click(create_api_token),focus(expiration_date),focus(token_name),click(cancel),click(user_settings) entities:doc:api_token backend:auth_ok outcome:partial duration:m_2_10 overall:data_entry ta",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/profile",
+        "/organizations/apitoken"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(api_tokens)",
+        "click(create_api_token)",
+        "focus(expiration_date)",
+        "focus(token_name)",
+        "click(cancel)",
+        "click(user_settings)"
+      ],
+      "entities": [
+        "doc:api_token"
+      ],
+      "errors": [],
+      "backend": [
+        "auth_ok"
+      ],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:apitoken",
+        "feature:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "11d8eb4c-fd26-4d4f-b572-60627e6bfff3": {
+    "device_uuid": "11d8eb4c-fd26-4d4f-b572-60627e6bfff3",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed their account settings, focused on the \"Upload custom icon\" option, and clicked to upload an icon. They then interacted with a warning about deleting an organization, double-clicked on it, and ultimately clicked to delete the organization after confirming their choice. Following this, they focused on the \"Save\" option multiple times and clicked it to save changes. Overall: manage account settings and delete organization.",
+    "compact": "pages:/organizations/account,/organizations/settings/profile intents:browse,edit actions:click(upload_custom_icon),click(delete_organization),click(save) backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:settings,feature:profile,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/account",
+        "/organizations/settings/profile"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(upload_custom_icon)",
+        "click(delete_organization)",
+        "click(save)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:profile",
+        "device:desktop"
+      ]
+    }
+  },
+  "7de9d15d-f9bc-4a85-a350-9fa081ed4d45": {
+    "device_uuid": "7de9d15d-f9bc-4a85-a350-9fa081ed4d45",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings page for managed credentials, clicked multiple times, and focused on various elements without notable actions. They then moved to the profile settings, clicked to edit the organization profile, attempted to delete the organization, and interacted with confirmation prompts, ultimately saving changes to the organization name. Overall: manage organization settings.",
+    "compact": "pages:/organizations/settings/managed-credentials,/organizations/settings/profile intents:browse,edit actions:click(button),focus(input) entities:doc:organization outcome:success duration:s_30_120 overall:data_entry tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/managed-credentials",
+        "/organizations/settings/profile"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "cda0b11e-d351-4008-a427-a3da8f15e91c": {
+    "device_uuid": "cda0b11e-d351-4008-a427-a3da8f15e91c",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings profile page, engaged in multiple clicks and focuses on various elements, attempted to delete an organization, faced a save error, and repeatedly interacted with the delete confirmation prompts without successfully completing the action; some details unavailable. Overall: failed to delete the organization.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile intents:edit actions:click(button),focus(input) errors:validation backend:save_fail outcome:fail duration:m_2_10 overall:data_entry tags:flow:settings,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile"
+      ],
+      "intents": [
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "386b7c1d-904b-4208-af4d-ac6bc45013fb": {
+    "device_uuid": "386b7c1d-904b-4208-af4d-ac6bc45013fb",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the organization settings page, clicked to edit the organization profile, and navigated through various settings. They focused on the 'Save' button multiple times, clicked to save changes, and also attempted to delete the organization, which prompted a warning about the action being irreversible. After several interactions, the user clicked on 'User settings' to continue their session. Overall: manage organization settings and user preferences.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile,/organizations/tigransargsyan/settings/user intents:browse,edit actions:click(edit),click(org_settings),click(save),click(delete),click(user_settings) entities:doc:organization backend:save_ok outcome:success duration:m_2_10 overall:data_entry tag",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile",
+        "/organizations/tigransargsyan/settings/user"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(edit)",
+        "click(org_settings)",
+        "click(save)",
+        "click(delete)",
+        "click(user_settings)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:profile",
+        "device:desktop"
+      ]
+    }
+  },
+  "65a9d168-9825-469d-a21d-71f40bdb4460": {
+    "device_uuid": "65a9d168-9825-469d-a21d-71f40bdb4460",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page, interacted multiple times with the \"Contact us\" option, and clicked on \"May 2025\" during their session; some details unavailable. Overall: engaged with support options.",
+    "compact": "pages:/organizations/settings/usage intents:browse actions:click(contact_us),focus(contact_us),click(may_2025) outcome:success duration:s_0_30 overall:content_read tags:device:desktop,feature:support",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/usage"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(contact_us)",
+        "focus(contact_us)",
+        "click(May_2025)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_0_30",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:support"
+      ]
+    }
+  },
+  "adbd4629-7c16-425d-86df-b06a974815ec": {
+    "device_uuid": "adbd4629-7c16-425d-86df-b06a974815ec",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated through their organization settings, starting from the profile page, then moved to permissions where they attempted to upload files but encountered a JavaScript requirement. They continued to the managed credentials page, followed by the usage page, where they engaged in various clicks and text edits. Overall: user engaged with settings and attempted file uploads.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile,/organizations/tigransargsyan/settings/permissions,/organizations/tigransargsyan/settings/managed-credentials,/organizations/tigransargsyan/settings/usage intents:browse actions:click(button),focus(input),textedit(input) outcome:success duration:m",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile",
+        "/organizations/tigransargsyan/settings/permissions",
+        "/organizations/tigransargsyan/settings/managed-credentials",
+        "/organizations/tigransargsyan/settings/usage"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "textedit(input)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "6f1fa7ea-2800-413d-81d2-36fd37f3cd51": {
+    "device_uuid": "6f1fa7ea-2800-413d-81d2-36fd37f3cd51",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page, engaged in multiple clicks and text edits, and focused on various elements throughout the session. They specifically clicked on \"ActivityData\" and continued interacting with the interface, but no specific outcomes or errors were recorded. Overall: engaged with settings and activity data.",
+    "compact": "pages:/organizations/settings/usage intents:browse actions:click(''),textedit(''),focus('') outcome:success duration:s_0_30 overall:content_read tags:device:desktop,feature:settings",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/usage"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click('')",
+        "textedit('')",
+        "focus('')"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_0_30",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "c15df7e5-7ed4-42f8-ae94-b76ecc607fb0": {
+    "device_uuid": "c15df7e5-7ed4-42f8-ae94-b76ecc607fb0",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed their home page, navigated to the managed credentials settings, and attempted to interact with various elements, including selecting a credentials provider and saving credentials. They encountered multiple prompts indicating the need for JavaScript to run the app, which may have hindered their actions. Overall: user engaged with credential management features.",
+    "compact": "pages:/home,/organizations/settings/managed-credentials intents:browse actions:click(button),focus(input) outcome:partial duration:m_2_10 overall:unknown tags:device:desktop,feature:credentials_management",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organizations/settings/managed-credentials"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "unknown",
+      "tags": [
+        "device:desktop",
+        "feature:credentials_management"
+      ]
+    }
+  },
+  "08b9cc5d-df6f-4c92-8b35-fd1eab039982": {
+    "device_uuid": "08b9cc5d-df6f-4c92-8b35-fd1eab039982",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page for managed credentials, interacted with various elements, and clicked on options related to \"Access Keys\" and \"Federated credentials.\" They focused on adding credentials multiple times and navigated through user settings. Overall: manage credentials efficiently.",
+    "compact": "pages:/organizations/settings/managed-credentials intents:browse actions:click('access keys'),click('federated credentials'),click('add credentials +'),click('org settings'),click('user settings') outcome:success duration:s_30_120 overall:unknown tags:feature:credentials,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/managed-credentials"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click('Access Keys')",
+        "click('Federated credentials')",
+        "click('Add credentials +')",
+        "click('Org settings')",
+        "click('User settings')"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "unknown",
+      "tags": [
+        "feature:credentials",
+        "device:desktop"
+      ]
+    }
+  },
+  "a506ef2c-5be3-4f7c-bab9-deb4fcf02560": {
+    "device_uuid": "a506ef2c-5be3-4f7c-bab9-deb4fcf02560",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page for managed credentials, interacted with various elements, and focused on options related to access keys and federated credentials. They clicked multiple times on the \"Access Keys\" and \"Federated credentials\" options, and attempted to upload files. The session included several focus events and clicks, indicating a thorough exploration of the interface. Overall: manage credentials and upload files.",
+    "compact": "pages:/organizations/settings/managed-credentials intents:browse actions:click(element),focus(element),type(input) outcome:success duration:m_2_10 overall:unknown tags:feature:credentials,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/managed-credentials"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(element)",
+        "focus(element)",
+        "type(input)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "unknown",
+      "tags": [
+        "feature:credentials",
+        "device:desktop"
+      ]
+    }
+  },
+  "549fd17e-4893-4b90-a6cc-1dd2981296c0": {
+    "device_uuid": "549fd17e-4893-4b90-a6cc-1dd2981296c0",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page for managed credentials, focused on the 'Credentials' section, and clicked on 'Add credentials +' multiple times. They interacted with various elements related to 'Access Keys' and 'Federated credentials', attempting to save their changes. Throughout the session, the user experienced repeated interactions with the interface but did not successfully complete the credential addition process. Overall: attempt to add credentials.",
+    "compact": "pages:/organizations/tigransargsyan/settings/managed-credentials intents:browse actions:click(add_credentials),click(access_keys),click(federated_credentials),click(save) outcome:abandoned duration:m_2_10 overall:data_entry tags:flow:credentials,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/managed-credentials"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(add_credentials)",
+        "click(access_keys)",
+        "click(federated_credentials)",
+        "click(save)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "abandoned",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:credentials",
+        "device:desktop"
+      ]
+    }
+  },
+  "23617c63-2539-435c-8a88-3a8a1f785d62": {
+    "device_uuid": "23617c63-2539-435c-8a88-3a8a1f785d62",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the settings profile page, performed multiple clicks and focus actions, indicating engagement with various elements on the page. The session included several double-clicks and text edits, suggesting attempts to modify settings or input information. Overall: user engaged with profile settings.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile intents:browse actions:click(button),focus(input),double-click(input),textedit(input) outcome:success duration:s_30_120 overall:content_read tags:device:desktop,feature:settings",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile"
+      ],
+      "intents": [
+        "browse"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)",
+        "double-click(input)",
+        "textedit(input)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "content_read",
+      "tags": [
+        "device:desktop",
+        "feature:settings"
+      ]
+    }
+  },
+  "a05bdaf4-ec1d-4d5e-ba12-da01962a1e36": {
+    "device_uuid": "a05bdaf4-ec1d-4d5e-ba12-da01962a1e36",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed their profile settings, attempted to edit the organization name, and faced issues with uploading a custom icon, including multiple clicks on the upload option and a delete action. They also navigated to the account page but encountered repeated messages about the inability to update the custom icon. Overall: user struggled with organization settings and icon updates.",
+    "compact": "pages:/organizations/settings/profile,/organizations/account intents:edit,browse actions:click(edit),click(upload_custom_icon),click(delete) entities:category:organization backend:save_fail outcome:fail duration:s_30_120 overall:troubleshoot tags:flow:settings,feature:upload,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/profile",
+        "/organizations/account"
+      ],
+      "intents": [
+        "edit",
+        "browse"
+      ],
+      "actions": [
+        "click(edit)",
+        "click(upload_custom_icon)",
+        "click(delete)"
+      ],
+      "entities": [
+        "category:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "troubleshoot",
+      "tags": [
+        "flow:settings",
+        "feature:upload",
+        "device:desktop"
+      ]
+    }
+  },
+  "aadfce32-e105-458e-9e97-bf2ec0eff709": {
+    "device_uuid": "aadfce32-e105-458e-9e97-bf2ec0eff709",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by navigating to their profile settings, focusing on various elements and clicking multiple times, including interactions related to uploading a custom icon. They then moved to the home page, clicked around, and returned to the profile settings for further adjustments, including saving changes. Finally, they accessed their account settings, exploring account info and permissions. Overall: manage account settings and preferences.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile,/tigransargsyan/home,/organizations/tigransargsyan/account intents:browse,edit actions:click(''),focus(''),navigate(/home),click('user settings'),click('account info'),click('permissions') backend:save_ok outcome:success duration:m_2_10 overall:da",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile",
+        "/tigransargsyan/home",
+        "/organizations/tigransargsyan/account"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click('')",
+        "focus('')",
+        "navigate(/home)",
+        "click('User settings')",
+        "click('Account info')",
+        "click('Permissions')"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "device:desktop"
+      ]
+    }
+  },
+  "8f9bd03e-17f5-423b-b3d3-fa4948cc0ebe": {
+    "device_uuid": "8f9bd03e-17f5-423b-b3d3-fa4948cc0ebe",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to their home page, clicked on their profile, and then accessed a conversation page. They proceeded to create a new organization, repeatedly attempted to input the organization name and ID, but encountered a validation error indicating that the organization already existed. After dismissing the error message, they made further attempts to create the organization. Overall: user faced challenges in organization creation.",
+    "compact": "pages:/home,/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f,/organization/new/create intents:browse,edit actions:click(profile),navigate(/conversations),click(create),type(input),click(dismiss) entities:doc:organization errors:validation outcome:partial duration:m_2_10 overall:data_entry tags:fl",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f",
+        "/organization/new/create"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(profile)",
+        "navigate(/conversations)",
+        "click(create)",
+        "type(input)",
+        "click(dismiss)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [],
+      "outcome": "partial",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:organization_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "301ed48b-cf10-4831-bda0-d09d3785d5ce": {
+    "device_uuid": "301ed48b-cf10-4831-bda0-d09d3785d5ce",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began by exploring a conversation about the name \"Maia\" but found no clear explanation. They then navigated to the organization creation page, clicked on the \"Create\" button multiple times, and encountered a validation error stating that the organization name already exists. After several attempts to create the organization, they ultimately dismissed the error message. Overall: attempt to create an organization.",
+    "compact": "pages:/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f,/organization/new/create intents:browse,signup actions:focus(input),click(create),click(dismiss) entities:doc:organization errors:validation outcome:fail duration:m_10_plus overall:data_entry tags:flow:organization_creation,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f",
+        "/organization/new/create"
+      ],
+      "intents": [
+        "browse",
+        "signup"
+      ],
+      "actions": [
+        "focus(input)",
+        "click(create)",
+        "click(dismiss)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:organization_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "ee9ae6e0-d543-48c6-a6af-73ad0c4cb7ad": {
+    "device_uuid": "ee9ae6e0-d543-48c6-a6af-73ad0c4cb7ad",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began on the home page, interacted with various elements, and attempted to upload PDFs. They then navigated to the organization creation page, clicked to create an organization multiple times, but encountered errors indicating that the organization name already existed. After several attempts to create the organization and dismissing error messages, they focused on editing the organization description and managing account details. Overall: faced challenges in organization creation.",
+    "compact": "pages:/home,/organization/new/create intents:browse,edit actions:click(button),focus(input) entities:doc:organization errors:validation backend:save_fail outcome:fail duration:m_10_plus overall:data_entry tags:flow:organization_creation,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organization/new/create"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(button)",
+        "focus(input)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [
+        "validation"
+      ],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:organization_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "93e4c036-5f1e-4159-a9f3-e3f6da5e0e73": {
+    "device_uuid": "93e4c036-5f1e-4159-a9f3-e3f6da5e0e73",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user navigated to the home page, clicked to add a new organization, and was redirected to the organization creation page. On this page, the user focused on the \"Create\" button multiple times and attempted to submit the organization creation form several times, but faced issues that prevented successful completion. The user also interacted with various elements on the page, including dismissing prompts. Overall: attempt to create a new organization.",
+    "compact": "pages:/home,/organization/new/create intents:browse,edit actions:click(add_new_organization),navigate(/organization/new/create),click(create),focus(create),click(dismiss) backend:save_fail outcome:fail duration:m_10_plus overall:data_entry tags:flow:organization_creation,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organization/new/create"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(add_new_organization)",
+        "navigate(/organization/new/create)",
+        "click(Create)",
+        "focus(Create)",
+        "click(Dismiss)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_fail"
+      ],
+      "outcome": "fail",
+      "duration_bucket": "m_10_plus",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:organization_creation",
+        "device:desktop"
+      ]
+    }
+  },
+  "f8c4138e-b73c-447a-8de6-e9a6d890bd68": {
+    "device_uuid": "f8c4138e-b73c-447a-8de6-e9a6d890bd68",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user began at the home page, clicked to upload PDFs, and then navigated to the organization profile settings. They focused on various elements, clicked to delete and edit the organization description, and made multiple attempts to save changes. The user also interacted with the organization name, making edits and dismissing prompts throughout the session. Overall: manage organization profile settings.",
+    "compact": "pages:/home,/organizations/3883/settings/profile intents:browse,edit actions:click(upload),navigate(/organizations/3883/settings/profile),click(delete),click(edit),click(save),click(dismiss) entities:doc:organization backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:profil",
+    "search_fprint": {
+      "pages": [
+        "/home",
+        "/organizations/3883/settings/profile"
+      ],
+      "intents": [
+        "browse",
+        "edit"
+      ],
+      "actions": [
+        "click(upload)",
+        "navigate(/organizations/3883/settings/profile)",
+        "click(delete)",
+        "click(edit)",
+        "click(save)",
+        "click(dismiss)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:profile_management",
+        "device:desktop"
+      ]
+    }
+  },
+  "6d93236f-6d17-4e7f-b0d8-f2e640851840": {
+    "device_uuid": "6d93236f-6d17-4e7f-b0d8-f2e640851840",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user focused on the 'Credentials' section, clicked on 'Org settings', and then navigated to the 'Profile' settings page. They interacted with various elements, including saving changes multiple times and editing the organization name. The session included several clicks and focuses on the 'Save' button, indicating an emphasis on updating settings. Overall: manage organization settings effectively.",
+    "compact": "pages:/organizations/341123/settings/managed-credentials,/organizations/341123/settings/profile intents:edit actions:focus(input),click(org_settings),click(save),click(edit_organization_name) entities:doc:organization backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:setti",
+    "search_fprint": {
+      "pages": [
+        "/organizations/341123/settings/managed-credentials",
+        "/organizations/341123/settings/profile"
+      ],
+      "intents": [
+        "edit"
+      ],
+      "actions": [
+        "focus(input)",
+        "click(org_settings)",
+        "click(save)",
+        "click(edit_organization_name)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:edit",
+        "device:desktop"
+      ]
+    }
+  },
+  "0e17b4e2-69eb-40b1-b5e4-3da12fee9902": {
+    "device_uuid": "0e17b4e2-69eb-40b1-b5e4-3da12fee9902",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings profile page, clicked to edit the organization name, and saved changes multiple times. They also interacted with the organization profile and API tokens sections, but specific details about the edits were not captured. Overall: user engaged with organization settings.",
+    "compact": "pages:/organizations/tigransargsyan/settings/profile intents:edit actions:click(edit_organization_name),click(save),click(edit_organization_profile),click(api_tokens) backend:save_ok outcome:success duration:s_30_120 overall:data_entry tags:flow:settings,feature:organization,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/tigransargsyan/settings/profile"
+      ],
+      "intents": [
+        "edit"
+      ],
+      "actions": [
+        "click(edit_organization_name)",
+        "click(save)",
+        "click(edit_organization_profile)",
+        "click(api_tokens)"
+      ],
+      "entities": [],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "s_30_120",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:organization",
+        "device:desktop"
+      ]
+    }
+  },
+  "73359072-a0a9-4e8f-9f9e-d3a66b2310a1": {
+    "device_uuid": "73359072-a0a9-4e8f-9f9e-d3a66b2310a1",
+    "user_id": "tigran.sargsyan@sailfishqa.com",
+    "human_summary": "The user accessed the settings page for their organization, interacted with various elements, and attempted to save changes multiple times. They also clicked on the organization name and initiated a delete action, which prompted a warning about the permanence of the action. After several interactions, including focusing on the 'Save' button and clicking 'Cancel', the user continued to make edits and navigate through user settings. Overall: manage organization settings and edits.",
+    "compact": "pages:/organizations/settings/profile intents:edit actions:click(save),click(delete),click(cancel),focus(input) entities:doc:organization backend:save_ok outcome:success duration:m_2_10 overall:data_entry tags:flow:settings,feature:edit,device:desktop",
+    "search_fprint": {
+      "pages": [
+        "/organizations/settings/profile"
+      ],
+      "intents": [
+        "edit"
+      ],
+      "actions": [
+        "click(save)",
+        "click(delete)",
+        "click(cancel)",
+        "focus(input)"
+      ],
+      "entities": [
+        "doc:organization"
+      ],
+      "errors": [],
+      "backend": [
+        "save_ok"
+      ],
+      "outcome": "success",
+      "duration_bucket": "m_2_10",
+      "overall_intent": "data_entry",
+      "tags": [
+        "flow:settings",
+        "feature:edit",
+        "device:desktop"
+      ]
+    }
+  }
+}

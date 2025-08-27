@@ -1,0 +1,873 @@
+Device UUID: a1f8a7fe-c49d-4008-a319-96fdf404ea04
+Fingerprint:
+pages: http://localhost:3000/recordings/e85dfbda-f388-40cd-b444-315bbda398d7, http://localhost:3000/insights/embedded/superset/dashboard/11/, http://localhost:3000/, http://localhost:3000/recordings
+actions: click_Insights, click_Charts, click_Trigger Exception #4, click_Dashboard, click_Recordings
+errors: exception_triggered_on_page2, MUI_error_on_page3
+backend_events: auth_success
+intent: view_insights_and_dashboard
+--------------------------------------------------------------------------------
+
+Device UUID: 14eba2aa-b5cf-4198-a0f6-232ebab2dc4f
+Fingerprint:
+pages: http://localhost:3000/recordings/d1372565-6397-40f1-bfa0-84859d3c9dcb, http://localhost:3000/insights/embedded/dashboard/list/
+actions: click_Insights, click_Dashboards, click_Recordings, click_Trigger Exception #4
+errors: Exception #4_on_page1, Exception #4_on_page2
+backend_events: auth_success, plugin_error_disabled_button
+intent: navigate_insights_and_view_recordings
+--------------------------------------------------------------------------------
+
+Device UUID: 2f6d2e20-7c56-4ce9-98c1-5ece87330ef2
+Fingerprint:
+pages: http://localhost:3000/recordings/d1372565-6397-40f1-bfa0-84859d3c9dcb, http://localhost:3000/insights/embedded/dashboard/list/, http://localhost:3000/insights/embedded/dashboard/list/
+actions: click_Trigger_Exception_4, click_Dashboards, click_Trigger_Exception_4, click_Recordings
+errors: MUI_error_on_page1
+backend_events: auth_success
+intent: view_dashboard_and_trigger_exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 214e0321-9f14-4818-b7f0-975a30a8b7dd
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/issues, http://localhost:3000/issues/596
+actions: click_Issues, click_Snoozed_until, click_tigran.sargsyan@sailfishqa.com, click_Trigger_Exception_4, click_Recordings
+errors: validateDOMNesting_error_on_page1, SynchronousOnlyOperation_error_on_page2, disabled_button_error_on_page3
+backend_events: auth_success, save_failed
+intent: report and manage issues
+--------------------------------------------------------------------------------
+
+Device UUID: 03a15231-3e73-487d-a9ec-6a25ec77dac1
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/issues, http://localhost:3000/issues/624, http://localhost:3000/issues/624
+actions: click_Issues, click_624, click_Other Occurrences, click_1, click_Specific Date/Time, click_10:45 PM, click_Snooze, click_11:00 PM, click_26, click_27, click_Trigger Exception #4, click_Recordings
+errors: get_more_than_one_ServiceIdentifier_on_page2, identifyServiceDetails_on_page3, trigger_using_nested_function_on_page4
+backend_events: auth_success, save_failed
+intent: view_and manage issue details and exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 0ad39dc1-c676-43a4-b619-b0e8fe23c775
+Fingerprint:
+pages: http://localhost:3000/announcements, http://localhost:3000/feature-requests, http://localhost:3000/
+actions: click_Hello, click_more, click_Submit_a_New_Feature_Request, click_Submit, click_Trigger_Exception_#4, click_Test_FR, click_Dashboard, click_Logs
+errors: DefaultCredentialsError_on_page3
+backend_events: auth_failed
+intent: submit a new feature request
+--------------------------------------------------------------------------------
+
+Device UUID: 4bef14b9-ac98-4ea1-b869-4bd615f9fad8
+Fingerprint:
+pages: http://localhost:3000/insights/embedded/tablemodelview/list/, http://localhost:3000/feature-requests
+actions: click_Feature_Requests, click_Submit_a_New_Feature_Request, click_Submit, click_Trigger_Exception_4, click_Dashboard
+errors: plugin_error_on_page2
+backend_events: 
+intent: submit a new feature request
+--------------------------------------------------------------------------------
+
+Device UUID: 3281065d-6219-40a5-addb-7912ee83ff02
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording  
+actions: click_Settings, click_Recording, click_General, click_RecordingsAll_Recordings_(4)User_Data, click_Discard, click_Trigger_Exception_#1  
+errors: MUI_disabled_button_error_on_page1, validateDOMNesting_warning_on_page1, value_prop_warning_on_page2, uncontrolled_input_warning_on_page3, update_component_warning_on_page3  
+backend_events: auth_failure, save_failed  
+intent: navigate_settings_and_manage_recordings
+--------------------------------------------------------------------------------
+
+Device UUID: 46ed4b86-768f-477b-9851-db9f8cea933f
+Fingerprint:
+pages: http://localhost:3000/feature-requests, http://localhost:3000/insights/embedded/superset/welcome/
+actions: click_Insights, click_SQL, click_SQL Lab, click_Trigger Exception #1, click_Recordings
+errors: plugin_error_on_page1, plugin_error_on_page2
+backend_events: auth_failed
+intent: explore feature requests and insights
+--------------------------------------------------------------------------------
+
+Device UUID: 63c3a82e-4bbf-4854-b2d6-280f749a1644
+Fingerprint:
+pages: http://localhost:3000/recordings/20d68dcf-0646-48eb-9262-9e834104c08e, http://localhost:3000/feature-requests
+actions: click_Feature_Requests, click_Click_on_Trigger_Exception_1, click_Click_on_Trigger_Exception_4, click_Submit, click_Trigger_Exception_1, click_Recordings
+errors: Exception_trigger_exception_1_on_page2, plugin_error_on_page2
+backend_events: auth_success, save_failed
+intent: submit feature requests and navigate recordings
+--------------------------------------------------------------------------------
+
+Device UUID: 8a1ddc95-2ed5-4c5e-81a0-8b6b005f3a95
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/settings/recording
+actions: click_Settings, click_General, click_Replace Domain for CSS, click_Privacy, click_Discard, click_Record user's real name, click_Trigger Exception #1, click_Issues
+errors: exception_triggered_on_page4
+backend_events: auth_success
+intent: configure settings and handle exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 8ba405d6-100b-43c4-a132-492675df5dd4
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/recording, http://localhost:3000/settings/setup
+actions: click_# of Live Users# of Daily, Weekly, and Monthly Active UsersUser Stats, click_settings, click_Frontend, click_Webhook Notification Settings, click_General, click_Save, click_Inline Images, click_Static Frontend / Unmanaged Sites, click_Save, click_Dashboard
+errors: Warning: `value` prop on `input` should not be null, Warning: A component is changing a controlled input to be uncontrolled, Error updating capture settings
+backend_events: auth_success, save_failed
+intent: configure settings and save changes
+--------------------------------------------------------------------------------
+
+Device UUID: 6392b7a3-44c5-422c-bd10-636b991b8aba
+Fingerprint:
+pages: http://localhost:3000/insights/embedded/chart/list/, http://localhost:3000/settings/setup, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording
+actions: click_Settings, click_Frontend, click_General, click_Inline Images, click_Save, click_Save, click_Save, click_Inline Images, click_Static Frontend / Unmanaged Sites, click_Save, click_General, click_Linear
+errors: Warning_value_prop_null_on_page2, NameError_get_company_from_info_async_on_page3, ApolloError_error_updating_capture_settings_on_page4
+backend_events: auth_success, save_failed
+intent: update_capture settings and navigate through settings
+--------------------------------------------------------------------------------
+
+Device UUID: ac61856d-a446-4485-9e1f-e2b4fbba9dce
+Fingerprint:
+pages: http://localhost:3000/settings/notifications, http://localhost:3000/
+actions: click_Add Webhook+, click_Save, click_Dashboard, click_Settings
+errors: TypeError_on_update_notification_settings, ApolloError_on_update_notification_settings
+backend_events: auth_failed, save_failed
+intent: update notification settings
+--------------------------------------------------------------------------------
+
+Device UUID: 1cb56504-e493-46cf-8bcd-dc2069d0bad4
+Fingerprint:
+pages: http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/
+actions: click_Webhook Notification Settings, click_Add Webhook+, click_Save, click_Cancel, click_Save, click_Email Notification Settings, click_CancelDiscardSave, click_Save, click_Dashboard, click_DB Settings
+errors: TypeError_on_update_notification_settings, ApolloError_on_update_notification_settings
+backend_events: auth_success, save_failed
+intent: user was attempting to update notification settings and save changes
+--------------------------------------------------------------------------------
+
+Device UUID: 82487076-7fec-4169-b39f-5c3f7ba69806
+Fingerprint:
+pages: http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications
+actions: click_Frontend_Configuration_Documentation, click_Install_/Setup, click_Notifications, click_Configuration, click_Integrations, click_Recording, click_Webhook_Notification_Settings, click_Add_Webhook+, click_Save, click_Discard, click_Integrations, click_Linear
+errors: JSON_object_must_be_str_bytes_or_bytearray_not_dict_on_page2
+backend_events: save_failed
+intent: user_setup_notification_settings
+--------------------------------------------------------------------------------
+
+Device UUID: 0ec14a66-9353-47d4-a8da-2bcc099639c9
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/feature-requests, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications
+actions: click_Feature Requests, click_Settings, click_Email Notification Settings, click_Webhook Notification Settings, click_Save, click_Add Webhook+Authentication Header (JSON), click_application/x-www-form-urlencoded, click_Save, click_Add Webhook+Authentication Header (JSON), click_Save, click_Insights, click_Dashboards
+errors: JSON_object_must_be_str_bytes_or_bytearray_not_dict_on_page_http://localhost:3000/settings/notifications
+backend_events: auth_success, save_failed
+intent: configure notification settings
+--------------------------------------------------------------------------------
+
+Device UUID: c78de7e7-4927-4afc-9442-99780bd2ece8
+Fingerprint:
+pages: http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications
+actions: click_Webhook Notification Settings, click_Add Webhook, click_Save, click_Save, click_Save, click_Save
+errors: JSON_decoding_error_on_page2
+backend_events: auth_success, save_failed
+intent: user_setting_up_webhooks
+--------------------------------------------------------------------------------
+
+Device UUID: c9f17b34-013d-49e8-8095-f35574d8aa84
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/issues/594, http://localhost:3000/issues, http://localhost:3000/issues/617, http://localhost:3000/issues, http://localhost:3000/issues, http://localhost:3000/issues, http://localhost:3000/issues/605, http://localhost:3000/issues, http://localhost:3000/issues
+actions: click_Yes, click_Issues, click_119, click_f3e0e73a-d586-4409-b714-b0c70cd245d5, click_Automatically, click_Manually, click_Issues, click_Issues, click_Recordings, click_Triages, click_Is Resolved, click_Logs, click_Issues, click_Yes, click_Disabled, click_Dashboard
+errors: none
+backend_events: none
+intent: navigate and manage issues
+--------------------------------------------------------------------------------
+
+Device UUID: ab916e79-29e1-4cc0-bdf6-53d5b3aa4e3f
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/issues/618, http://localhost:3000/issues/618, http://localhost:3000/issues, http://localhost:3000/issues/597, http://localhost:3000/issues, http://localhost:3000/logs, http://localhost:3000/issues, http://localhost:3000/issues, http://localhost:3000/issues/596, http://localhost:3000/issues
+actions: click_2_days_ago, click_select_all_desserts, click_Issues, click_603, click_about_5_hours_ago, click_Issues, click_No, click_Yes, click_1_day_ago, click_Yes, click_No
+errors: DefaultCredentialsError_on_page6, DefaultCredentialsError_on_page4
+backend_events: 
+intent: navigate_and_manage_issues
+--------------------------------------------------------------------------------
+
+Device UUID: 86b4bc9a-33c9-44a1-8bc8-09dff1d1d3e7
+Fingerprint:
+pages: http://localhost:3000/recordings/28bb61ac-2b9d-4f5b-b139-16fba04f5746, http://localhost:3000/issues, http://localhost:3000/issues/580, http://localhost:3000/recordings, http://localhost:3000/issues, http://localhost:3000/issues, http://localhost:3000/recordings
+actions: click_6m3s, click_@-webkit-keyframes animation-61bdi0, click_Issues, click_Yes, click_Disabled, click_Unresolved, click_Issues, click_Recordings, click_Triages
+errors: MUI_disabled_button_error_on_page2, MUI_validateDOMNesting_error_on_page6
+backend_events: auth_success, save_failed
+intent: view and manage insights and issues
+--------------------------------------------------------------------------------
+
+Device UUID: cd97e2e7-ee7e-4325-8996-2a0595b12837
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/issues/624, http://localhost:3000/
+actions: click_Issues, click_624, click_Edit Issue, click_Save, click_Cancel, click_Dashboard, click_Insights, click_Dashboards
+errors: get_error_more_than_one_ServiceIdentifier_on_page3
+backend_events: None
+intent: view_and_edit_issue
+--------------------------------------------------------------------------------
+
+Device UUID: b8fc3258-3b2c-4f16-b2cb-968a421c5f14
+Fingerprint:
+pages: http://localhost:3000/settings/setup, http://localhost:3000/issues, http://localhost:3000/issues/596  
+actions: click_Issues, click_Automatically, click_Edit Issue, click_Save, double_click_Save, click_Cancel, click_Recordings  
+errors: none  
+backend_events: none  
+intent: edit_issue_details
+--------------------------------------------------------------------------------
+
+Device UUID: 3872a1eb-b54e-4f47-87af-aa8aa1743c14
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/issues/625
+actions: click_Issues, click_Edit Issue, click_Save, click_Cancel, click_Recordings
+errors: get_returned_more_than_one_ServiceIdentifier_on_page2
+backend_events: 
+intent: view_and_edit_issues
+--------------------------------------------------------------------------------
+
+Device UUID: 9867e246-a94a-4ac1-8370-da05b3756251
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/issues/602, http://localhost:3000/announcements
+actions: click_Automatically, click_Edit Issue, click_Save, click_Save, click_Cancel, click_Announcements, click_Settings
+errors: none
+backend_events: none
+intent: edit an issue and navigate to announcements
+--------------------------------------------------------------------------------
+
+Device UUID: 9d869f16-aa47-4f8c-b233-83f7dadaf881
+Fingerprint:
+pages: http://localhost:3000/recordings/2a7164c9-bc4c-4f51-b271-bc1eceefd6d7, http://localhost:3000/issues, http://localhost:3000/issues/40  
+actions: click_issues, click_edit_issue, click_save, click_cancel, click_disable, search_other_occurrences  
+errors: save_failed_on_page3  
+backend_events: auth_success, save_failed  
+intent: edit issue and manage recordings
+--------------------------------------------------------------------------------
+
+Device UUID: e2869b93-ac0b-41ba-90e4-7f796a442615
+Fingerprint:
+pages: http://localhost:3000/issues/636, http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/issues/636
+actions: click_Edit Issue, click_Save, click_Cancel, click_Dashboard, click_Issues, click_636, click_Recordings
+errors: none
+backend_events: none
+intent: edit and manage issue
+--------------------------------------------------------------------------------
+
+Device UUID: 5c5e315e-f596-4482-b08c-446039448327
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/issues/434, http://localhost:3000/issues, http://localhost:3000/issues/434
+actions: click_Issues, click_Last Seen, click_Edit Issue, click_Save, click_Cancel, click_Dashboard
+errors: none
+backend_events: none
+intent: edit and save issue details
+--------------------------------------------------------------------------------
+
+Device UUID: f70950fe-5ce3-471f-8775-41fe4236564e
+Fingerprint:
+pages: http://localhost:3000/login
+actions: click_Sign_in_with_Google, click_Recordings, click_Insights, click_DB_Settings, click_Announcements, click_Select_CompanySailfish, click_Settings, click_Site_Configuration, click_CNAME, click_Dashboard, click_Trigger_Exception_2, click_Logs, click_select_all_desserts, click_Search
+errors: Standard_Exception_on_page1, File_not_found_exception_on_page1
+backend_events: auth_success, save_failed
+intent: user_login_and_navigate_dashboard
+--------------------------------------------------------------------------------
+
+Device UUID: 8d72dfbb-0975-447a-b8b8-6d80d77ec720
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/announcements, http://localhost:3000/
+actions: click_Announcements, click_Dashboard, click_Trigger Exception #2, click_Search
+errors: Standard_Exception_on_page3, File_not_found_on_backend_request
+backend_events: auth_failure, save_failed
+intent: user navigated to view issues, announcements, and logs
+--------------------------------------------------------------------------------
+
+Device UUID: 8997b877-3d6c-49e3-bac7-f60b5c49543d
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/announcements, http://localhost:3000/recordings, http://localhost:3000/
+actions: click_Announcements, click_here, click_Dashboard, click_Recordings, click_Live, click_Trigger Exception #2, click_Triages
+errors: Standard Exception_on_page4
+backend_events: 
+intent: navigate and explore announcements and recordings
+--------------------------------------------------------------------------------
+
+Device UUID: d479de42-92ab-40af-9acc-0221a4ffa668
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/announcements, http://localhost:3000/
+actions: click_Announcements, click_hereforyou...toreadonlyif youdateBanner annoucement test to get started.setup We're excited to have you on-board and look forward to getting you setup.  Please go to Welcome to Sailfish!Hellomoreannou, click_here, click_exist, click_Dashboard, click_# of Live Users, click_We'll be adding the following functionality over the next few weeks, so keep an eye out on our navigation pane:, click_Trigger Exception #2, click_# of Daily, Weekly, and Monthly Active Sessions, click_new_req
+errors: Standard Exception_on_page3
+backend_events: 
+intent: User navigated through announcements and dashboard, encountered exceptions while exploring functionality.
+--------------------------------------------------------------------------------
+
+Device UUID: aa07a3b4-99ca-411b-8157-2dc2b5892bb8
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/issues/618, http://localhost:3000/issues/596, http://localhost:3000/issues/596
+actions: click_618, click_596, click_Trigger Exception #2, click_Exception 1504, click_3/7/2025, click_Info, click_focused view switch, click_local only switch, click_Dashboard
+errors: FloatingPointError_on_page3, ApolloError_on_page3
+backend_events: none
+intent: view_and troubleshoot issues
+--------------------------------------------------------------------------------
+
+Device UUID: 29fea15e-5ca4-441d-886b-16b55e9ec330
+Fingerprint:
+pages: http://localhost:3000/announcements, http://localhost:3000/issues, http://localhost:3000/issues/597, http://localhost:3000/issues/597, http://localhost:3000/
+actions: click_Issues, click_597, click_local_only_switch, click_Trigger_Exception_#2, click_Dashboard, click_Logs
+errors: FloatingPointError_on_page3, ApolloError_on_page4
+backend_events: auth_success, save_failed
+intent: user exploring issues and attempting to trigger exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 62cd9dab-d2ef-43fe-a71e-6434b6d01459
+Fingerprint:
+pages: http://localhost:3000/recordings/bc804b0e-50df-4d9c-aa2f-a11f3350fe6d, http://localhost:3000/issues, http://localhost:3000/logs, http://localhost:3000/triages, http://localhost:3000/triage/44, http://localhost:3000/, http://localhost:3000/settings/setup
+actions: click_Issues, click_Logs, click_Triages, click_44, click_Trigger Exception #0, click_Dashboard, click_settings, click_Sailfish
+errors: load_credentials_from_file_not_found_on_page2, trigger_exception_0_on_page5
+backend_events: auth_failed, exception_triggered
+intent: user navigated through logs and settings, attempting to trigger and handle exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 524e87c6-6523-4b30-a9c1-eeddcc90820a
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/triages, http://localhost:3000/triage/44, http://localhost:3000/recordings
+actions: click_Insights, click_Triages, click_No, textedit_6s, click_2m45s, click_Trigger Exception #0, click_Create IssueShare Triages > Triage 44, click_Recordings, click_Issues
+errors: Standard_Exception_on_page3
+backend_events: None
+intent: navigate_triage_management
+--------------------------------------------------------------------------------
+
+Device UUID: 31b59a16-90f9-49d7-887b-d914d31709eb
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/triages, http://localhost:3000/triage/44
+actions: click_Triages, click_Documentation, click_44, click_Navigated to http://localhost:3000/recordings, click_Devices, click_Create IssueShare, click_AI Summary, click_Logs & Exceptions, click_Trigger Exception #0, click_Issues
+errors: Standard Exception_on_page_http://localhost:3000/triage/44
+backend_events: 
+intent: navigate and interact with triage documentation and exceptions
+--------------------------------------------------------------------------------
+
+Device UUID: 56b2e3fd-222d-4a75-b223-5152dd83a645
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/triages, http://localhost:3000/triage/44
+actions: click_Documentation, click_Triages, click_Loading...11_days_agoManually44Created_AtIssuesCreatedIssue_ID, click_You_need_to_enable_JavaScript_to_run_this_app, click_50, click_Triages, click_Has_IssueHas_Issue, click_Loading...11_days_agoManually44Created_AtIssuesCreatedIssue_ID, click_No, click_Manually, textEdit_6s, textEdit_1m18s, textEdit_1m0s, textEdit_12s, click_Share, click_Log, click_Frontend, click_to_learn_more, click_"MUI:_You_are_providing_a_disabled_button_child_to_the_Tooltip_component, click_"Uncaught_TypeError:_Cannot_read_properties_of_null_(reading_'pause')", click_AI_Summary, click_You_need_to_enable_JavaScript_to_run_this_app, click_Trigger_Exception_#0, click_Devices, click_desktop_Unknown, click_Dashboards
+errors: Standard_Exception_on_page3
+backend_events: auth_success, save_failed
+intent: browse triages and resolve issues
+--------------------------------------------------------------------------------
+
+Device UUID: 8b17819a-6028-46e2-ae03-a28d01d0f050
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/recording, http://localhost:3000/
+actions: click_Settings, click_Email_Notification_Settings, click_Webhook_Notification_Settings, click_Privacy, click_Record_user's_real_name, click_Record_user's_Date_of_Birth, click_Install_/_Setup, click_Dashboard, click_Feature_Requests
+errors: none
+backend_events: none
+intent: configure notification settings and user information
+--------------------------------------------------------------------------------
+
+Device UUID: 103ede8f-153b-4748-bfe8-9ae38ad6eb89
+Fingerprint:
+pages: http://localhost:3000/issues/647, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/
+actions: click_Settings, click_Privacy, click_Record_user's_real_name, click_Dashboard, click_Issues
+errors: 
+backend_events: 
+intent: adjust settings and record user information
+--------------------------------------------------------------------------------
+
+Device UUID: 51c7112a-64df-4c53-a038-6c2a188f2c34
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/recording, http://localhost:3000/recordings
+actions: click_Issue_ID, click_Last_Seen, click_Snoozed_Mode, click_Dashboard, click_Announcements, click_Settings, click_Webhook_Notification_Settings, click_Privacy, click_Record_user's_real_name, click_Record_user's_Date_of_Birth, click_Recordings, click_Next
+errors: none
+backend_events: none
+intent: configure settings and view recordings
+--------------------------------------------------------------------------------
+
+Device UUID: 8e58a6d1-3aa6-4e85-896f-0ad246cbe2ab
+Fingerprint:
+pages: http://localhost:3000/insights/embedded/tablemodelview/list/, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/settings/recording
+actions: click_Settings, click_General, double_click_Inline_Images, click_Inline_Images, click_Discard, click_Privacy, click_Record_user's_real_name, double_click_Record_user's_real_name, click_..., click_Sailfish, click_Dashboard
+errors: none
+backend_events: none
+intent: user configuration and data management
+--------------------------------------------------------------------------------
+
+Device UUID: 660db31e-72d7-4fd6-b0b6-2124c65c079d
+Fingerprint:
+pages: http://localhost:3000/triages, http://localhost:3000/settings/setup, http://localhost:3000/settings/setup, http://localhost:3000/settings/configuration, http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications
+actions: click_Yes, click_tigran.sargsyan@sailfishqa.com, click_Settings, click_Frontend, click_Install / Setup, click_Site Configuration, click_Recordings, click_Settings, click_Email Notification Settings, click_Save, click_DiscardSave, click_Save, click_Dashboards, click_Insights
+errors: exception_on_page1, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7, exception_on_page7
+backend_events: auth_success, save_failed
+intent: configure email notification settings
+--------------------------------------------------------------------------------
+
+Device UUID: 56f7381f-a626-440f-aa65-138aea3b7099
+Fingerprint:
+pages: http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/issues/578, http://localhost:3000/
+actions: click_Email_Notification_Settings, click_Webhook_Notification_Settings, click_Add_Webhook, click_Discard, click_Save, click_Dashboard, click_Documentation, click_Issues, click_Disabled, click_Recordings
+errors: json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3, json_loads_error_on_page3
+backend_events: auth_success, save_failed
+intent: update_notification_settings and navigate to documentation
+--------------------------------------------------------------------------------
+
+Device UUID: b782cc9c-2b38-4f8a-8e51-6d37295e8025
+Fingerprint:
+pages: http://localhost:3000/announcements, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/logs, http://localhost:3000/
+actions: click_SailfishDashboardRecordingsLogsTriagesIssuesDocumentationInsightsDashboardsChartsDatasetsSQLDB_SettingsFeature_RequestsAnnouncementsSettings, click_Settings, click_Frontend_Configuration_Documentation, click_Insights, click_Settings, click_Webhook_Notification_Settings, click_Email_Notification_Settings, click_Save, click_DiscardSave, click_Logs, click_Documentation, click_Triages
+errors: JSON_load_error_on_page4, file_not_found_error_on_credentials_load
+backend_events: auth_success
+intent: update notification settings and explore configurations
+--------------------------------------------------------------------------------
+
+Device UUID: e7f3fcf5-d4a4-4112-987e-814e6dd13e0a
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/recording, http://localhost:3000/settings/recording, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/logs, http://localhost:3000/triages
+actions: click_Settings, click_Privacy, click_General, click_Backend & Server-Side Scripts, click_Notifications, click_Email Notification Settings, click_Save, click_Enter email addresses..., click_DiscardSave, click_Save, click_Cancel, click_Logs, click_Triages, click_Dashboard
+errors: Function 'loads' in '/usr/local/lib/python3.12/json/__init__.py' line 339: the JSON object must be str, bytes or bytearray, not dict, Function 'load_credentials_from_file' in '/usr/local/lib/python3.12/site-packages/google/auth/_default.py' line 125: File /tmp/application_default_credentials.json was not found.
+backend_events: auth_failed, save_failed
+intent: user configuration of notification settings
+--------------------------------------------------------------------------------
+
+Device UUID: d4ec606e-445b-420b-8bdb-292a2f8e08e7
+Fingerprint:
+pages: http://localhost:3000/settings/notifications, http://localhost:3000/issues, http://localhost:3000/issues/639, http://localhost:3000/issues/639, http://localhost:3000/issues/639
+actions: click_Triages, click_Issues, click_Show Snoozed, click_Disabled, click_Exception 1594, click_3/27/2025, 5:47:21 PM, click_Trigger Exception #3, click_Dashboard
+errors: Exception 1594_on_page3, Exception 1595_on_page4, Triggered Inside Class_on_graphQL_request
+backend_events: 
+intent: view_and manage issues
+--------------------------------------------------------------------------------
+
+Device UUID: 6f543f2c-ee91-46d6-92c0-61b09dc6ea4b
+Fingerprint:
+pages: http://localhost:3000/settings/configuration, http://localhost:3000/issues, http://localhost:3000/issues/625, http://localhost:3000/issues/625, http://localhost:3000/
+actions: click_backend_api_url, click_issues, click_show_snoozed, click_show_resolved, click_other_occurrences, click_snooze, click_next_release, click_trigger_exception_3, click_recordings, click_triages
+errors: get_returned_more_than_one_serviceidentifier_on_page2, triggered_inside_class_on_page4
+backend_events: auth_success
+intent: navigate and resolve issues
+--------------------------------------------------------------------------------
+
+Device UUID: 91ce9a59-0afd-4c18-940f-11efc29d8ba0
+Fingerprint:
+pages: http://localhost:3000/feature-requests, http://localhost:3000/issues, http://localhost:3000/issues, http://localhost:3000/issues/594, http://localhost:3000/
+actions: click_Submit a New Feature Request, click_Issues, click_Show Resolved, click_50, click_Snooze, click_Occurrence Info, click_Specific Date/Time, click_3:45 PM, click_Snoozed until 2025-04-07T11:45:00.000Z, click_Welcome, click_Insights, click_DB Settings
+errors: javaScript_required_on_page2, Exception_on_page4
+backend_events: auth_success, save_failed
+intent: submit feature request, view issues, snooze notifications
+--------------------------------------------------------------------------------
+
+Device UUID: 82af80cd-b526-40c2-b63b-9520a9c31bd6
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/issues/595, http://localhost:3000/issues/595, http://localhost:3000/issues/595, http://localhost:3000/issues/595
+actions: click_Issues, click_595, click_local_only_switch, click_focused_view_switch, click_Other_OccurrencesOccurrence_Info, click_3/27/2025, 4:31:32_PMException_1579, click_3/17/2025, 12:38:17_PM, click_2, click_2/28/2025, 5:37:51_PM, click_Next_release, click_Trigger_Exception_#3, click_local_only_switch, click_Sailfish
+errors: Exception_1579_on_page3, Exception_1554_on_page4, Exception_1558_on_page4, Exception_1432_on_page5
+backend_events: none
+intent: view_and_interact_with_issue_details
+--------------------------------------------------------------------------------
+
+Device UUID: 6c5544b4-3798-4d1c-9d0b-9c731423257d
+Fingerprint:
+pages: http://localhost:3000/logs, http://localhost:3000/triages, http://localhost:3000/triage/44, http://localhost:3000/triages, http://localhost:3000/
+actions: click_Triages, click_Manually, click_AI Summary, click_Create Issue, click_Save, click_Cancel, click_Dashboard
+errors: no_access_token_found_on_create_issue
+backend_events: auth_failed, save_failed
+intent: create and save an issue
+--------------------------------------------------------------------------------
+
+Device UUID: e8f57507-ff1a-43ff-8a25-d20c775a0729
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/triages, http://localhost:3000/triage/44
+actions: click_Welcome_to_Sailfish, click_Triages, click_Manually, click_Loading..., click_Error_updating_notification_settings, click_Create_Issue, click_Save, click_Close_modal, click_Sailfish
+errors: Uncaught_TypeError_on_page_http://localhost:3000/triage/44, ApolloError_on_page_http://localhost:3000/triage/44, No_existing_access_token_on_graphql_request
+backend_events: auth_failed, create_issue_failed
+intent: submit_issue_report
+--------------------------------------------------------------------------------
+
+Device UUID: 62c54e92-e9b6-4b9b-9443-c7af1df1205c
+Fingerprint:
+pages: http://localhost:3000/recordings/dd9fe8c3-2b63-40cf-8fd6-ad11219b0309, http://localhost:3000/triage/45
+actions: click_Examine, click_Triage, click_Create Issue, click_Save, click_Cancel, click_Recordings, click_Dashboard
+errors: No_existing_access_token_on_page2
+backend_events: auth_failed
+intent: create_issue and navigate dashboards
+--------------------------------------------------------------------------------
+
+Device UUID: 8d4216b0-1428-44f2-84ac-35df449a73c0
+Fingerprint:
+pages: http://localhost:3000/logs, http://localhost:3000/triages, http://localhost:3000/triage/45
+actions: click_Auto-validate, click_ScQLAuto-validateSearch, click_Search, click_Manually, click_Create Issue, click_Save, click_Close modal, click_Insights, click_Other Similar Recordings
+errors: file_not_found_on_load_credentials, access_token_not_found_on_create_issue
+backend_events: auth_failed, save_failed
+intent: validate data and create an issue
+--------------------------------------------------------------------------------
+
+Device UUID: 26f3f3f9-7198-49ed-ba3d-aab254fc0ea1
+Fingerprint:
+pages: http://localhost:3000/settings/integrations, http://localhost:3000/recordings, http://localhost:3000/triages, http://localhost:3000/triage/45, http://localhost:3000/
+actions: click_GitHub_Integrate_with, click_Recordings, click_Triages, click_0–0_of_025Rows_per_page, click_You_need_to_enable_JavaScript_to_run_this_app, click_Create_Issue, click_Save, click_Cancel, click_Close_modal, click_Automated_Issue
+errors: JavaScript_enabled_error_on_page3, No_existing_access_token_on_page4
+backend_events: auth_failed, create_issue_failed
+intent: create and save an issue in the system
+--------------------------------------------------------------------------------
+
+Device UUID: da551da2-3111-4a99-b4bf-20d376a0a39a
+Fingerprint:
+pages: http://localhost:3000/insights/embedded/superset/welcome/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/recordings, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/, http://localhost:3000/issues, http://localhost:3000/settings/setup  
+actions: click_Settings, click_Webhook Notification Settings, click_Add Webhook+, click_Save, click_Recordings, click_Dashboard, click_Issues, click_Email Notification Settings, submit_form_Save  
+errors: Please provide a valid JSON object_on_settings/notifications  
+backend_events: auth_success, save_failed  
+intent: user is configuring webhook notifications
+--------------------------------------------------------------------------------
+
+Device UUID: d5758c10-892d-4a1e-9cba-72aac46caed9
+Fingerprint:
+pages: http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/setup, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/
+actions: click_Contact_your_Customer_support, click_Recordings, click_Settings, click_Install_Setup, click_Webhook_Notification_Settings, click_Authentication_Header_JSON, click_Add_Webhook, click_Save, click_Dashboard, click_Live, click_Settings, click_Feature_Requests
+errors: Trigger_Exception_on_page3
+backend_events: auth_success
+intent: User seeking support and configuring notification settings.
+--------------------------------------------------------------------------------
+
+Device UUID: dacc8b2a-a8a9-485b-8935-e209b37a1f93
+Fingerprint:
+pages: http://localhost:3000/insights/embedded/superset/welcome/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/insights/embedded/dashboard/list/, http://localhost:3000/feature-requests, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications
+actions: click_Settings, click_Email Notification Settings, click_Webhook Notification Settings, click_Add Webhook+, click_Save, click_Feature Requests, click_Settings, click_Webhook Notification Settings, click_Add Webhook+, click_Save, click_Dashboard
+errors: Please provide a valid JSON object_on_page8, Please provide a valid JSON object_on_page8
+backend_events: none
+intent: configure webhook notifications and settings
+--------------------------------------------------------------------------------
+
+Device UUID: f67741b1-eb6d-4dfa-842c-9fb70f729d8d
+Fingerprint:
+pages: http://localhost:3000/recordings/1c1b590b-01dc-4c93-ada4-affe0ec880a0, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/logs, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/settings/setup
+actions: click_Settings, click_Install / Setup, click_Notifications, click_Email Notification Settings, click_Webhook Notification Settings, click_Add Webhook+, click_Save, click_Dashboard, click_Recordings
+errors: JSON_decoding_error_on_page1, credential_file_not_found_on_backend_event
+backend_events: auth_success, save_failed
+intent: configure notification settings and manage webhooks
+--------------------------------------------------------------------------------
+
+Device UUID: 1205a87d-00b4-48ce-8082-a5f8dedf3493
+Fingerprint:
+pages: http://localhost:3000/logs, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/settings/configuration, http://localhost:3000/settings/notifications, http://localhost:3000/recordings, http://localhost:3000/settings/setup, http://localhost:3000/settings/notifications, http://localhost:3000/settings/notifications, http://localhost:3000/, http://localhost:3000/settings/setup, http://localhost:3000/
+actions: click_Settings, click_Email Notification Settings, click_Webhook Notification Settings, click_Add Webhook, click_Save, click_Dashboard
+errors: file_not_found_load_credentials_on_page1
+backend_events: auth_success, save_failed
+intent: configure notification settings
+--------------------------------------------------------------------------------
+
+Device UUID: f31fc878-5dc8-466c-ba5e-74f3e5a10c5a
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/feature-requests
+actions: click_Feature Requests, click_Announcements, click_Submit a New Feature Request, click_Submit, click_3/27/2025, click_Dashboard
+errors: value_too_long_for_type_character_varying_on_page2
+backend_events: 
+intent: Submit a new feature request
+--------------------------------------------------------------------------------
+
+Device UUID: b546b94f-59c5-46d2-8eb8-815b19fae64a
+Fingerprint:
+pages: http://localhost:3000/triages, http://localhost:3000/feature-requests
+actions: click_Feature_Requests, click_Submit_a_New_Feature_Request, click_Submit, click_Issues
+errors: value_too_long_for_type_character_varying_on_page2
+backend_events: 
+intent: submit_feature_request
+--------------------------------------------------------------------------------
+
+Device UUID: 7876790b-9fab-4076-89d7-30cb1ce7bf45
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/feature-requests, http://localhost:3000/recordings, http://localhost:3000/feature-requests
+actions: click_Feature_Requests, click_Submit_a_New_Feature_Request, click_Recordings, click_just_a_dummy_text, click_aaa, click_Dashboard
+errors: value_too_long_for_type_character_varying(255)_on_page2
+backend_events: 
+intent: submit_feature_request
+--------------------------------------------------------------------------------
+
+Device UUID: debb1d3d-b173-45e6-9f23-c91a421397f2
+Fingerprint:
+pages: http://localhost:3000/, http://localhost:3000/feature-requests
+actions: click_Feature_Requests, click_Submit_a_New_Feature_Request, submit_Feature_Request
+errors: value_too_long_for_type_character_varying_on_page_feature_requests
+backend_events: none
+intent: submit a new feature request
+--------------------------------------------------------------------------------
+
+Device UUID: d9ccf0ad-21db-43ef-aa8d-f0537acfd7b9
+Fingerprint:
+pages: http://localhost:3000/issues, http://localhost:3000/feature-requests
+actions: click_Feature Requests, click_Submit a New Feature Request, click_Dashboard
+errors: value_too_long_for_type_character_varying(255)_on_page2
+backend_events: auth_success, save_failed
+intent: submit a new feature request
+--------------------------------------------------------------------------------
+
+Device UUID: 0e26fdba-36da-4ab1-b871-87fc1e28464f
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/account  
+actions: click_Manage_your_personal_Activeloop_account_details, click_API_tokens, click_User_settings, click_Account_info, click_Org_settings, click_Save, click_Cancel  
+errors: save_failed_on_page1  
+backend_events: none  
+intent: manage_account_and_organization_details
+--------------------------------------------------------------------------------
+
+Device UUID: 33673f28-e2e6-43e5-98f9-d83640f03add
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/conversations/02a92db7-f39f-4919-aa4b-28469d966338, https://beta.activeloop.dev/organizations/tigransargsyan/account, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/account
+actions: click, click, click, click, click, click, click, click, double_click, click, click, click, click, click, save, save, save, save, save, click, click, click
+errors: none
+backend_events: none
+intent: manage account settings and user profile
+--------------------------------------------------------------------------------
+
+Device UUID: a1ce557d-6dec-48a0-a1f8-a3a4bbcec884
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/tigransargsyan/conversations/02a92db7-f39f-4919-aa4b-28469d966338, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/account  
+actions: click_what_is_Bosphor, click_how_are_you, click_Dismiss, click_some_organization_4Organization, click_Edit_organization_name, click_Save, click_User_settings, click_Save, click_Save, click_Cancel, click_Save, click_Save, click_Cancel  
+errors: none  
+backend_events: none  
+intent: gather information and update organization settings
+--------------------------------------------------------------------------------
+
+Device UUID: de79cbbb-418e-4d0d-bd06-d77f24c95435
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/usage, https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials, https://beta.activeloop.dev/organizations/tigransargsyan/settings/permissions  
+actions: click, click, click, click  
+errors: JavaScript_required_on_page3  
+backend_events:  
+intent: access and manage organizational settings
+--------------------------------------------------------------------------------
+
+Device UUID: a9013227-bd99-4ddd-9db4-41256d1e1ed6
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials, https://beta.activeloop.dev/organizations/tigransargsyan/account, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/apitoken, https://beta.activeloop.dev/organizations/tigransargsyan/settings/permissions
+actions: click_button1, click_button2, click_button3, click_button4, click_button5, click_button6, click_button7, click_button8, click_button9, click_button10, click_button11, click_button12, click_button13, click_button14, click_button15, click_button16, click_button17, click_button18, click_button19, click_button20, click_button21, click_button22, click_button23, click_button24, click_button25, click_button26, click_button27, click_button28, click_button29, click_button30, click_button31, click_button32, click_button33, click_button34, click_button35, click_button36, click_button37, click_button38, click_button39, click_button40, click_button41, click_button42
+errors: javascript_error_on_page1, javascript_error_on_page5, javascript_error_on_page3, javascript_error_on_page4
+backend_events: auth_success
+intent: user settings management
+--------------------------------------------------------------------------------
+
+Device UUID: 658732f5-de23-4b62-a7b3-6b42232a2b22
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/conversations/02a92db7-f39f-4919-aa4b-28469d966338, https://beta.activeloop.dev/organizations/tigransargsyan/settings/permissions  
+actions: click_Selected files:, click_Add user to org +, click_Dismiss, click_test  
+errors: JavaScript_disabled_on_page2  
+backend_events: none  
+intent: manage organization settings and add users
+--------------------------------------------------------------------------------
+
+Device UUID: ae20bceb-d771-4167-a5b4-f8f6385c5176
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/organizations/tigransargsyan/apitoken  
+actions: click_Activity, click_Activity, click_Dismiss, click_tigransargsyan, click_Set expiration date, click_Create API token, click_Cancel, click_+Create API token, click_You don't have any tokens yet  
+errors: JavaScript_required_on_page2  
+backend_events: none  
+intent: create_api_token
+--------------------------------------------------------------------------------
+
+Device UUID: 2d5f85be-d532-493f-949f-75d12bb27a2a
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/conversations/6154a9ee-0d77-46dc-91fa-9febdb3b2ac7, https://beta.activeloop.dev/organizations/tigransargsyan/apitoken
+actions: click_ActivityData, click_Create_API_token, click_Create_API_token, click_Create_API_token, click_Create_API_token, click_some_organization_99, click_Create_API_token, click_Dismiss, click_Create_API_token, click_Cancel, click_Create_API_token, click_Create_API_token
+errors: JavaScript_required_on_page2
+backend_events: 
+intent: create_API_token
+--------------------------------------------------------------------------------
+
+Device UUID: fad07534-befb-4cb3-93f5-569f6de58ebc
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/organizations/tigransargsyan/apitoken
+actions: click_button1, click_button2, click_button3, click_Create_API_token, click_Cancel, click_Create_API_token, click_Create_API_token, click_Create_API_token, click_Create_API_token, click_Create_API_token
+errors: JavaScript_error_on_page2
+backend_events: none
+intent: create API token
+--------------------------------------------------------------------------------
+
+Device UUID: 0bf58f91-eaa1-4a6c-a232-25d1fd361bf9
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/apitoken  
+actions: click_API tokens, click_Create API token, click_Set expiration date, click_Cancel, click_User settings  
+errors: JavaScript_error_on_page2  
+backend_events: auth_success, save_failed  
+intent: create_new_API_token
+--------------------------------------------------------------------------------
+
+Device UUID: 11d8eb4c-fd26-4d4f-b572-60627e6bfff3
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/account, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile  
+actions: click_Upload_custom_icon, click_Delete_organization, click_Cancel, click_Save  
+errors: none  
+backend_events: none  
+intent: update account settings and delete organization
+--------------------------------------------------------------------------------
+
+Device UUID: 7de9d15d-f9bc-4a85-a350-9fa081ed4d45
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile
+actions: click_Edit organization profile, click_Delete organization, click_Delete Organization, click_Cancel, click_Save, click_Save, click_tigransargsyan
+errors: none
+backend_events: none
+intent: manage organization settings
+--------------------------------------------------------------------------------
+
+Device UUID: cda0b11e-d351-4008-a427-a3da8f15e91c
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile
+actions: click_Delete organization, click_Cancel, click_Delete organization, click_Delete organization, click_cannot saveAbout organization
+errors: cannot_save_on_page1
+backend_events: save_failed
+intent: delete organization
+--------------------------------------------------------------------------------
+
+Device UUID: 386b7c1d-904b-4208-af4d-ac6bc45013fb
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile
+actions: click_Edit organization profile, click_Org settings, click_Save, click_Delete organization, click_Save, click_ActivityData, click_User settings
+errors: none
+backend_events: none
+intent: update organization profile settings
+--------------------------------------------------------------------------------
+
+Device UUID: 65a9d168-9825-469d-a21d-71f40bdb4460
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/usage  
+actions: click_Contact_us, click_May_2025, click_Contact_us  
+errors: none  
+backend_events: none  
+intent: user seeking help or information regarding usage settings
+--------------------------------------------------------------------------------
+
+Device UUID: adbd4629-7c16-425d-86df-b06a974815ec
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/settings/permissions, https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials, https://beta.activeloop.dev/organizations/tigransargsyan/settings/usage  
+actions: click, click, click_upload_files, click_upload_files, click, click, click, click, click, click, click, click  
+errors: javascript_required_on_page2  
+backend_events:  
+intent: manage organization settings
+--------------------------------------------------------------------------------
+
+Device UUID: 6f1fa7ea-2800-413d-81d2-36fd37f3cd51
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/usage
+actions: click, click, click, click, click, click, click, click, click, click, double-click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click
+errors: none
+backend_events: none
+intent: navigate and interact with settings and usage details
+--------------------------------------------------------------------------------
+
+Device UUID: c15df7e5-7ed4-42f8-ae94-b76ecc607fb0
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials  
+actions: click_Managed_credentials, click_SaveDeep_Lake_credentials_name, click_Access_Keys, click_Federated_credentials  
+errors: JavaScript_disabled_on_page2  
+backend_events: auth_success  
+intent: manage_credentials
+--------------------------------------------------------------------------------
+
+Device UUID: 08b9cc5d-df6f-4c92-8b35-fd1eab039982
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials
+actions: click_Access_Keys, click_Federated_credentials, click_Add_credentials_+, click_Org_settings, click_User_settings
+errors: JavaScript_required_error
+backend_events: none
+intent: manage_credentials
+--------------------------------------------------------------------------------
+
+Device UUID: a506ef2c-5be3-4f7c-bab9-deb4fcf02560
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials  
+actions: click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click  
+errors: JavaScript_disabled_on_page1  
+backend_events: none  
+intent: manage credentials and upload files
+--------------------------------------------------------------------------------
+
+Device UUID: 549fd17e-4893-4b90-a6cc-1dd2981296c0
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/managed-credentials
+actions: click_Access_KeysFederated_credentials, click_Add_credentials_+, click_Save, click_Federated_credentials, click_Access_Keys
+errors: role_ARN_is_invalid_on_page1
+backend_events: 
+intent: add_federated_credentials
+--------------------------------------------------------------------------------
+
+Device UUID: 23617c63-2539-435c-8a88-3a8a1f785d62
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile  
+actions: click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click  
+errors: none  
+backend_events: none  
+intent: update profile settings
+--------------------------------------------------------------------------------
+
+Device UUID: a05bdaf4-ec1d-4d5e-ba12-da01962a1e36
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/account
+actions: click_Edit organization name, click_Upload custom icon, click_Delete, click_User settings
+errors: cannot_update_custom_icon_on_page1, enable_JavaScript_on_page2
+backend_events: None
+intent: update organization profile and icon
+--------------------------------------------------------------------------------
+
+Device UUID: aadfce32-e105-458e-9e97-bf2ec0eff709
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile, https://beta.activeloop.dev/organizations/tigransargsyan/account
+actions: click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click, click
+errors: none
+backend_events: none
+intent: update user settings and account information
+--------------------------------------------------------------------------------
+
+Device UUID: 8f9bd03e-17f5-423b-b3d3-fa4948cc0ebe
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/home, https://beta.activeloop.dev/tigransargsyan/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f, https://beta.activeloop.dev/organization/new/create
+actions: click_tigransargsyan, click_some_organization, click_CreateOrganization_name, click_Create, click_Dismiss
+errors: organization_already_exists_on_create_page
+backend_events: auth_success, save_failed
+intent: create new organization
+--------------------------------------------------------------------------------
+
+Device UUID: 301ed48b-cf10-4831-bda0-d09d3785d5ce
+Fingerprint:
+pages: https://beta.activeloop.dev/tigransargsyan/conversations/ac00b0b6-caaa-4361-8a1b-f9de28498b1f, https://beta.activeloop.dev/organization/new/create, https://beta.activeloop.dev/organization/new/create
+actions: click_some_organization_111Organization, click_Create, click_Create, click_Dismiss, click_Create, click_Organization_ID, click_Organization_with_name_cant_be_soooo_already_exists
+errors: Organization_with_name_cant_be_soooo_already_exists_on_page3
+backend_events: 
+intent: create_new_organization
+--------------------------------------------------------------------------------
+
+Device UUID: ee9ae6e0-d543-48c6-a6af-73ad0c4cb7ad
+Fingerprint:
+pages: https://beta.activeloop.dev/3883/home, https://beta.activeloop.dev/organization/new/create  
+actions: click_Submit, click_Create, click_Dismiss, click_CreateOrganization_name_optional_Organization_ID  
+errors: Organization_with_name_already_exists_on_page2, Organization_with_name_can't_save_already_exists_on_page2  
+backend_events: none  
+intent: create_new_organization
+--------------------------------------------------------------------------------
+
+Device UUID: 93e4c036-5f1e-4159-a9f3-e3f6da5e0e73
+Fingerprint:
+pages: https://beta.activeloop.dev/3883/home, https://beta.activeloop.dev/organization/new/create  
+actions: click_Add new organization, click_Create, click_Create, click_Create, click_Create, click_Create, click_Create, click_Create, click_Create, click_Dismiss, click_Create, click_Create, click_Create, click_ActivityData, click_Activity  
+errors: none  
+backend_events: none  
+intent: create a new organization
+--------------------------------------------------------------------------------
+
+Device UUID: f8c4138e-b73c-447a-8de6-e9a6d890bd68
+Fingerprint:
+pages: https://beta.activeloop.dev/3883/home, https://beta.activeloop.dev/organizations/3883/settings/profile  
+actions: click_SubmitUpload your PDFs and then ask anything you'd like, click_Organization profile, click_Save, click_Delete, click_Edit organization profile, click_Dismiss, click_Permissions  
+errors: delete_organization_confirmation_error_on_page2  
+backend_events: auth_success, save_failed  
+intent: update organization settings and profile
+--------------------------------------------------------------------------------
+
+Device UUID: 6d93236f-6d17-4e7f-b0d8-f2e640851840
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/341123/settings/managed-credentials, https://beta.activeloop.dev/organizations/341123/settings/profile
+actions: click_Org_settings, click_Save, click_Edit_organization_name, click_User_settings
+errors: none
+backend_events: none
+intent: manage organization settings and user profile
+--------------------------------------------------------------------------------
+
+Device UUID: 0e17b4e2-69eb-40b1-b5e4-3da12fee9902
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile
+actions: click_Edit_organization_name, click_Save, click_Some_organization_111, click_Edit_organization_profile, click_Save, click_API_tokens
+errors: 
+backend_events: 
+intent: update_organization_profile
+--------------------------------------------------------------------------------
+
+Device UUID: 73359072-a0a9-4e8f-9f9e-d3a66b2310a1
+Fingerprint:
+pages: https://beta.activeloop.dev/organizations/tigransargsyan/settings/profile  
+actions: click_Save, click_SoMEEE organization, click_Delete organization, click_CancelSave, click_Edit organization name, click_User settings  
+errors: none  
+backend_events: none  
+intent: update organization settings
+--------------------------------------------------------------------------------
+

@@ -43,47 +43,47 @@ class FingerprintEvaluator:
         logger.info(f"Loading combined data from {file_path}")
         with open(file_path, 'r', encoding='utf-8') as f:
             return json.load(f)
-    
-    def get_fingerprint_for_device(self, device_uuid: str) -> dict:
-        """Get fingerprint for a specific device UUID from Milvus"""
+
+    def get_embedding_for_device(self, device_uuid: str) -> List[float]:
+        """Get embedding for a specific device UUID from Milvus"""
         try:
             expr = f'device_uuid == "{device_uuid}"'
             results = self.collection.query(
                 expr=expr,
-                output_fields=["text"]
+                output_fields=["embedding"]
             )
             
             if results:
-                fingerprint_text = results[0]["text"]
-                try:
-                    return json.loads(fingerprint_text)
-                except json.JSONDecodeError:
-                    return {"raw_text": fingerprint_text}
+                return results[0]["embedding"]
             else:
-                logger.warning(f"No fingerprint found for device_uuid: {device_uuid}")
+                logger.warning(f"No embedding found for device_uuid: {device_uuid}")
                 return None
         except Exception as e:
-            logger.error(f"Error querying fingerprint for {device_uuid}: {e}")
+            logger.error(f"Error querying embedding for {device_uuid}: {e}")
             return None
     
-    def search_similar_fingerprints(self, query_fingerprint: dict, top_k: int) -> List[Dict[str, Any]]:
+    def search_similar_fingerprints(self, query_device_uuid: str, top_k: int) -> List[Dict[str, Any]]:
         """Search for similar fingerprints using vector similarity"""
         try:
-            if not self.embedding_generator:
-                self.setup_embedding_generator()
-            
-            query_text = json.dumps(query_fingerprint, sort_keys=True)
-            query_embedding = self.embedding_generator.generate_embeddings([query_text])
+            # Get the existing embedding for the query device
+            query_embedding = self.get_embedding_for_device(query_device_uuid)
+            if query_embedding is None:
+                logger.error(f"Could not retrieve embedding for device: {query_device_uuid}")
+                return []
             
             search_params = {
                 "metric_type": "COSINE",
                 "params": {"nprobe": 10}
             }
             
+            # Exclude the query device from search results
+            expr = f'device_uuid != "{query_device_uuid}"'
+            
             results = self.collection.search(
-                data=query_embedding.tolist(),
+                data=[query_embedding],
                 anns_field="embedding",
                 param=search_params,
+                expr=expr,
                 limit=top_k,
                 output_fields=["device_uuid", "user_id", "text"]
             )
@@ -91,16 +91,10 @@ class FingerprintEvaluator:
             similar_fingerprints = []
             for hits in results:
                 for hit in hits:
-                    fingerprint_text = hit.entity.get("text")
-                    try:
-                        fingerprint_json = json.loads(fingerprint_text)
-                    except json.JSONDecodeError:
-                        fingerprint_json = {"raw_text": fingerprint_text}
-                    
                     similar_fingerprints.append({
                         "device_uuid": hit.entity.get("device_uuid"),
                         "user_id": hit.entity.get("user_id"),
-                        "fingerprint": fingerprint_json,
+                        "fingerprint": hit.entity.get("text"),
                         "score": hit.score
                     })
             
@@ -110,15 +104,38 @@ class FingerprintEvaluator:
             logger.error(f"Error searching similar fingerprints: {e}")
             return []
     
+    def calculate_top_k_metrics(self, ground_truth_set: set, predicted_uuids: list, query_device_uuid: str, k: int) -> Dict[str, float]:
+        """Calculate precision, recall, and F1 for top-k predictions"""
+        # Take top-k predictions
+        top_k_predicted = predicted_uuids[:k]
+        predicted_set = set(top_k_predicted)
+     
+        true_positives = len(predicted_set.intersection(ground_truth_set))
+        
+        # Precision: of the k predictions, how many are correct?
+        precision = true_positives / k if k > 0 else 0.0
+        
+        # Recall: of all ground truth items, how many did we find in top-k?
+        recall = true_positives / len(ground_truth_set) if ground_truth_set else 0.0
+        
+        # F1: harmonic mean of precision and recall
+        f1 = 2 * (precision * recall) / (precision + recall) if (precision + recall) > 0 else 0.0
+        
+        return {
+            "precision": precision,
+            "recall": recall,
+            "f1": f1
+        }
+
     def evaluate_similarity_search(self, combined_data: List[Dict[str, Any]]) -> Dict[str, Any]:
         """Evaluate similarity search against ground truth"""
         logger.info("Starting evaluation of similarity search")
         
         total_queries = 0
         successful_queries = 0
-        total_precision = 0
-        total_recall = 0
-        total_f1 = 0
+        
+        # Track metrics for different top-k values (1 to 10)
+        top_k_metrics = {k: {"precision": 0, "recall": 0, "f1": 0} for k in range(1, 11)}
         
         results = []
         
@@ -131,15 +148,8 @@ class FingerprintEvaluator:
             
             total_queries += 1
             
-            # Get fingerprint for current device
-            query_fingerprint = self.get_fingerprint_for_device(device_uuid)
-            if not query_fingerprint:
-                logger.warning(f"No fingerprint found for {device_uuid}, skipping")
-                continue
-            
-            # Search for similar fingerprints
-            n = len(similar_sessions)
-            similar_fingerprints = self.search_similar_fingerprints(query_fingerprint, n)
+            # Search for similar fingerprints (get top 10 for evaluation)
+            similar_fingerprints = self.search_similar_fingerprints(device_uuid, 10)
             
             if not similar_fingerprints:
                 logger.warning(f"No similar fingerprints found for {device_uuid}")
@@ -150,70 +160,71 @@ class FingerprintEvaluator:
             # Extract predicted device UUIDs
             predicted_uuids = [fp['device_uuid'] for fp in similar_fingerprints]
             
-            # Calculate metrics
+            # Calculate ground truth set
             ground_truth_set = set(similar_sessions)
-            predicted_set = set(predicted_uuids)
             
-            # Remove the query device from predictions (it should not be in results)
-            predicted_set.discard(device_uuid)
+            # Log small ground truth sets for analysis
+            if len(ground_truth_set) < 5:
+                logger.info(f"Small ground truth set for {device_uuid}: {len(ground_truth_set)} items")
             
-            # Calculate precision, recall, F1
-            if len(predicted_set) > 0:
-                precision = len(ground_truth_set.intersection(predicted_set)) / len(predicted_set)
-            else:
-                precision = 0.0
-                
-            if len(ground_truth_set) > 0:
-                recall = len(ground_truth_set.intersection(predicted_set)) / len(ground_truth_set)
-            else:
-                recall = 0.0
-                
-            if precision + recall > 0:
-                f1 = 2 * (precision * recall) / (precision + recall)
-            else:
-                f1 = 0.0
+            # Calculate top-k metrics for k=1 to 10
+            k_metrics = {}
+            for k in range(1, 11):
+                k_metrics[k] = self.calculate_top_k_metrics(ground_truth_set, predicted_uuids, device_uuid, k)
             
-            total_precision += precision
-            total_recall += recall
-            total_f1 += f1
+            # Debug logging for first few queries
+            if total_queries <= 3:
+                logger.info(f"DEBUG Query {total_queries}:")
+                logger.info(f"  Query device: {device_uuid}")
+                logger.info(f"  Ground truth: {list(ground_truth_set)}")
+                logger.info(f"  Top 3 predictions: {predicted_uuids[:3]}")
+                logger.info(f"  Top1 correct: {predicted_uuids[0] in ground_truth_set if predicted_uuids else False}")
+            
+            # Accumulate top-k metrics
+            for k in range(1, 11):
+                top_k_metrics[k]["precision"] += k_metrics[k]["precision"]
+                top_k_metrics[k]["recall"] += k_metrics[k]["recall"]
+                top_k_metrics[k]["f1"] += k_metrics[k]["f1"]
             
             # Store results
             result = {
                 "query_device_uuid": device_uuid,
                 "ground_truth": list(ground_truth_set),
-                "predicted": list(predicted_set),
-                "precision": precision,
-                "recall": recall,
-                "f1": f1,
+                "predicted": predicted_uuids,
+                "k_metrics": k_metrics,
                 "similar_fingerprints": similar_fingerprints
             }
             results.append(result)
             
-            logger.info(f"Query {total_queries}: {device_uuid} - Precision: {precision:.3f}, Recall: {recall:.3f}, F1: {f1:.3f}")
+            metric_str = ", ".join([f"Top{k} F1: {k_metrics[k]['f1']:.3f}" for k in range(1, 11)])
+            logger.info(f"Query {total_queries}: {device_uuid} - {metric_str}")
         
-        # Calculate overall metrics
+        # Calculate average top-k metrics
         if successful_queries > 0:
-            avg_precision = total_precision / successful_queries
-            avg_recall = total_recall / successful_queries
-            avg_f1 = total_f1 / successful_queries
+            avg_top_k_metrics = {}
+            for k in range(1, 11):
+                avg_top_k_metrics[f"top{k}"] = {
+                    "precision": top_k_metrics[k]["precision"] / successful_queries,
+                    "recall": top_k_metrics[k]["recall"] / successful_queries,
+                    "f1": top_k_metrics[k]["f1"] / successful_queries
+                }
         else:
-            avg_precision = avg_recall = avg_f1 = 0.0
+            avg_top_k_metrics = {f"top{k}": {"precision": 0.0, "recall": 0.0, "f1": 0.0} for k in range(1, 11)}
         
         evaluation_summary = {
             "total_queries": total_queries,
             "successful_queries": successful_queries,
-            "average_precision": avg_precision,
-            "average_recall": avg_recall,
-            "average_f1": avg_f1,
+            "top_k_metrics": avg_top_k_metrics,
             "results": results
         }
         
         logger.info("Evaluation completed:")
         logger.info(f"  Total queries: {total_queries}")
         logger.info(f"  Successful queries: {successful_queries}")
-        logger.info(f"  Average Precision: {avg_precision:.3f}")
-        logger.info(f"  Average Recall: {avg_recall:.3f}")
-        logger.info(f"  Average F1: {avg_f1:.3f}")
+        logger.info("Top-K Metrics:")
+        for k in range(1, 11):
+            metrics = avg_top_k_metrics[f"top{k}"]
+            logger.info(f"    Top{k} - Precision: {metrics['precision']:.3f}, Recall: {metrics['recall']:.3f}, F1: {metrics['f1']:.3f}")
         
         return evaluation_summary
     
